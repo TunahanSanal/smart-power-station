@@ -1,0 +1,38 @@
+#include <stdint.h>
+typedef int GPIO_PinState;
+#define GPIO_PIN_SET 1
+#define GPIO_PIN_RESET 0
+#define ESTOP_BTN_Pin 1
+#define MODE_BTN_Pin 2
+#define BOARD_LED_Pin 4
+#define LED_GREEN_Pin 8
+#define LED_RED_Pin 16
+#define GPIO_PIN_6 64
+#define GPIO_PIN_7 128
+#define GPIOA 0
+#define ESTOP_BTN_GPIO_Port 0
+#define MODE_BTN_GPIO_Port 0
+#define BOARD_LED_GPIO_Port 0
+#define LED_GREEN_GPIO_Port 0
+#define LED_RED_GPIO_Port 0
+#define GPIO_MODE_OUTPUT_PP 0
+#define GPIO_NOPULL 0
+#define GPIO_SPEED_FREQ_LOW 0
+#define HAL_OK 0
+#define TIM_CHANNEL_1 1
+#define TIM_CHANNEL_2 2
+#define TIM2 2
+#define __HAL_TIM_SET_COMPARE(a,b,c) ((void)0)
+#define __DMB() ((void)0)
+#define __disable_irq() ((void)0)
+#define __get_PRIMASK() 0U
+#define __set_PRIMASK(x) ((void)(x))
+typedef struct {int Pin, Mode, Pull, Speed;} GPIO_InitTypeDef;
+typedef struct {int Instance;} TIM_HandleTypeDef;
+uint32_t HAL_GetTick(void);
+int HAL_TIM_Base_Start_IT(TIM_HandleTypeDef*);
+void Error_Handler(void);
+void HAL_GPIO_Init(int,GPIO_InitTypeDef*);
+void HAL_GPIO_WritePin(int,int,int);
+void HAL_GPIO_TogglePin(int,int);
+int HAL_GPIO_ReadPin(int,int);
