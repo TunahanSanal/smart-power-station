@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "powerstation"
+version = "1.0.0"
+description = "Smart Power Station desktop master"
+requires-python = ">=3.12,<3.13"
+dependencies = ["PyQt6==6.9.1", "pyserial==3.5", "matplotlib==3.10.3"]
+
+[tool.setuptools]
+packages = ["powerstation", "powerstation.ui", "powerstation.assets"]
+package-dir = {"" = "src", "powerstation.assets" = "assets"}
+
+[tool.setuptools.package-data]
+"powerstation.assets" = ["*.png", "*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+qt_api = "pyqt6"
