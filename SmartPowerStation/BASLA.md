@@ -1,4 +1,4 @@
-# Smart Power Station — Faz 1 / USB CDC + STM32 sanal ölçümleri
+# Smart Power Station - Faz 1 / USB CDC + STM32 sanal ölçümleri
 
 Bu proje yüklediğiniz SmartPowerStation.zip üzerinden hazırlanmıştır. Python uygulamasının src/powerstation/protocol.py, simulator.py, models.py ve serial_transport.py kaynakları referans alınmıştır. Python dosyaları değiştirilmedi. Bu bir fiziksel sensör firmware'i değildir. Arayüzde USB CDC / Real seçeneği bağlantının gerçek olduğunu gösterir; 5 V, akım, güç, enerji ve referans değerleri sentetiktir. Fiziksel ölçüm gibi raporlamayın.
 
@@ -12,7 +12,7 @@ Bu proje yüklediğiniz SmartPowerStation.zip üzerinden hazırlanmıştır. Pyt
 
 ## Uygulama testi
 - HELLO: `1,OK,SPS,1` (seq değişebilir). GET: DISARMED, 5000 mV, 0 mA, 0 mW, limit 250 mA, valid=1 (sanal model geçerli).
-- ARM -> ARMED; START -> RUNNING. Load %50 -> 114 mA, 568 mW. Ref %100 -> yaklaşık 50–100 ms içinde 3300 mV. 50% sabit yükte 10 saniye yaklaşık 5682 mJ = 5.682 J.
+- ARM -> ARMED; START -> RUNNING. Load %50 -> 114 mA, 568 mW. Ref %100 -> yaklaşık 50-100 ms içinde 3300 mV. 50% sabit yükte 10 saniye yaklaşık 5682 mJ = 5.682 J.
 - STOP -> DISARMED, load ve ref duty sıfır; referans sanal RC zaman sabiti 10 ms ile söner. RESET_E yalnızca DISARMED.
 - Watchdog: Kart beslemesi devam ederken geçerli komut gelmezse 2 s sonra FAULT bit 2. Normal GUI disconnect STOP gönderirse watchdog değil DISARMED beklenir. USB reset/yeniden yapılandırma da disarm eder. CLEAR ardından yeniden ARM/START gerekir.
 - Board LED yaklaşık 500 ms'de bir toggle. Dahili LED kart revizyonuna bağlıdır.

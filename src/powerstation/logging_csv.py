@@ -1,5 +1,6 @@
 """Bounded asynchronous CSV recording in raw protocol units."""
 import csv
+import sys
 from collections import deque
 from threading import Condition, Thread
 from time import monotonic
@@ -9,6 +10,22 @@ HEADER = (
     "downstream_mW", "energy_mJ", "ref_mV", "limit_mA", "load_permille",
     "ref_permille", "state", "fault_bits", "valid",
 )
+
+
+def _csv_delimiter():
+    if sys.platform != "win32":
+        return ","
+
+    import winreg
+
+    try:
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, r"Control Panel\International") as settings:
+            separator, _ = winreg.QueryValueEx(settings, "sList")
+    except OSError:
+        return ","
+    if isinstance(separator, str) and len(separator) == 1 and separator not in '"\r\n\0':
+        return separator
+    return ","
 
 
 def row(sample):
@@ -72,8 +89,8 @@ class Recorder:
                 kind, value = self.tasks.popleft() if self.tasks else ("flush", None)
             try:
                 if kind == "start":
-                    handle = self.opener(value, "w", encoding="utf-8", newline="")
-                    writer = csv.writer(handle)
+                    handle = self.opener(value, "w", encoding="utf-8-sig", newline="")
+                    writer = csv.writer(handle, delimiter=_csv_delimiter())
                     writer.writerow(HEADER)
                     handle.flush()
                     self.notify("active", str(value))

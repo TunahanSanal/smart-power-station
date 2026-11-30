@@ -1,4 +1,4 @@
-# Test raporu — Smart Power Station 1.0.0
+# Test raporu - Smart Power Station 1.0.0
 
 Ortam Windows 11 Home Single Language x64, CPython 3.12.13, PyQt6/Qt 6.9.1, pyserial 3.5, Matplotlib 3.10.3, pytest 8.4.1 ve pytest-qt 4.4.0. Fonksiyonel testler Qt offscreen'de yürütüldü. İki hedef pencere boyutu ve ekran görüntüleri ayrıca Qt'nin yerel Windows platformunda doğrulandı. Tarihler İstanbul yerel saatindedir.
 

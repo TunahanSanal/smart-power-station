@@ -1,16 +1,23 @@
 from collections import deque
-from math import nan
+from math import isfinite, nan
 
 from matplotlib.backends.backend_qtagg import FigureCanvasQTAgg
 from matplotlib.figure import Figure
 from matplotlib.ticker import MaxNLocator
-from PyQt6.QtCore import QTimer
+from PyQt6.QtCore import QSize, QTimer
 from PyQt6.QtWidgets import QSizePolicy, QTabWidget
+
+from .theme import (
+    MONO_FONT_MIN, PLOT_AXIS_FOOTER, PLOT_HEADROOM, PLOT_LEGEND_STRIP, PLOT_PREFERRED_HEIGHT,
+    plot_line_style, scaled_pixel, size_rule,
+    style_plot_axes, ui_scale,
+)
 
 
 class Plot(FigureCanvasQTAgg):
     def __init__(self, metric, colors):
         self.metric = metric
+        self._colors = colors
         figure = Figure(figsize=(5, 1.8), facecolor=colors["panel"])
         super().__init__(figure)
         self.drawing_enabled = True
@@ -18,21 +25,40 @@ class Plot(FigureCanvasQTAgg):
         self.idle_timer.setSingleShot(True)
         self.idle_timer.timeout.connect(self._draw_idle)
         self.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Expanding)
-        self.setMinimumSize(300, 150)
-        figure.subplots_adjust(left=0.13, right=0.98, bottom=0.27, top=0.93)
+        size_rule(self, "setMinimumSize", 300, 150)
+        figure.subplots_adjust(left=0.13, right=0.98, bottom=0.27)
         self.axis = figure.add_subplot(facecolor=colors["plot"])
-        self.axis.tick_params(colors=colors["muted"], labelsize=8)
-        self.axis.set_ylabel(metric.unit, color=colors["muted"], size=9)
-        self.axis.set_xlabel("Oturum süresi (s)", color=colors["muted"], size=9, labelpad=1)
+        self.axis.set_ylabel(metric.unit)
+        self.axis.set_xlabel("Oturum süresi (s)", labelpad=8)
         self.axis.xaxis.set_major_locator(MaxNLocator(6, integer=True))
         self.axis.yaxis.set_major_locator(MaxNLocator(4))
-        self.axis.grid(color=colors["edge"], alpha=0.6, linewidth=0.6)
-        for spine in self.axis.spines.values():
-            spine.set_color(colors["edge"])
-        (self.line,) = self.axis.plot([], [], color=colors["accent"], lw=1.55, label=metric.name)
-        self.axis.legend(loc="upper right", facecolor=colors["plot"], edgecolor=colors["edge"],
-                         labelcolor=colors["fg"], fontsize=8)
+        (self.line,) = self.axis.plot([], [], label=metric.name, **plot_line_style(colors))
+        style_plot_axes(self.axis, colors)
         self.setAccessibleName(f"{metric.name} grafiği ({metric.unit})")
+
+    def sizeHint(self):
+        # The figure follows the allocated space. Its current size must not
+        # become the preferred size used to measure the layout.
+        s = ui_scale(self)
+        return QSize(scaled_pixel(500, s), scaled_pixel(PLOT_PREFERRED_HEIGHT, s))
+
+    def apply_presentation_scale(self, s):
+        self.line.set_linewidth(plot_line_style(self._colors, s)["linewidth"])
+        style_plot_axes(self.axis, self._colors, s)
+        self._position_axes(s)
+        self.draw_idle()
+
+    def resizeEvent(self, event):
+        super().resizeEvent(event)
+        self._position_axes(ui_scale(self))
+
+    def _position_axes(self, s):
+        height = max(1, self.height())
+        strip = max(scaled_pixel(PLOT_LEGEND_STRIP, s), MONO_FONT_MIN + 6)
+        footer = max(scaled_pixel(PLOT_AXIS_FOOTER, s), MONO_FONT_MIN * 4)
+        top = max(0.58, 1 - strip / height)
+        bottom = min(0.5, footer / height)
+        self.figure.subplots_adjust(top=top, bottom=bottom)
 
     def draw_idle(self):
         # A canvas-owned timer cancels queued draws when Qt destroys the canvas.
@@ -63,8 +89,13 @@ class Plot(FigureCanvasQTAgg):
         self.axis.set_xlim(left, max(end, seconds))
         self.axis.relim()
         self.axis.autoscale_view(scalex=False)
-        if not any(value == value for value in y):
-            self.axis.set_ylim(0, 1, auto=True)
+        low, high = self.axis.dataLim.intervaly
+        if isfinite(high):
+            lower, upper = self.axis.get_ylim()
+            span = high - low or upper - lower
+            self.axis.set_ylim(lower, max(upper, high + span * PLOT_HEADROOM), auto=True)
+        else:
+            self.axis.set_ylim(0, 1 + PLOT_HEADROOM, auto=True)
         self.draw_idle()
 
 
@@ -82,6 +113,10 @@ class Charts(QTabWidget):
 
     def invalidate(self, *args):
         self.dirty = True
+
+    def apply_presentation_scale(self, s):
+        for plot in self.plots:
+            plot.apply_presentation_scale(s)
 
     def stop_drawing(self):
         for plot in self.plots:

@@ -4,21 +4,21 @@ Bu uygulama `PYTHON_AGENT_SPECIFICATION_Rev1_1.md` Bölüm 5 sözleşmesini uygu
 
 ## Çerçeve ve oturum
 
-ASCII, LF (`\n`), cevapta ve simülatör isteklerinde CRLF kabul edilir. LF dahil üst sınır 128 byte. PC `seq,COMMAND[,arg]\n` gönderir. Cihazın cevabı `seq,OK[,payload]\n` veya `seq,ERR,CODE\n` biçimindedir. STM32 kendiliğinden veri göndermez. `seq` 1–65535 aralığında ilerler ve sonra 1'e döner. Başarılı veya reddedilmiş her yeni mantıksal istek sıra numarasını tüketir. Retry aynı paketi ve aynı sıra numarasını kullanır. Eşleşmeyen sıra veya yinelenen cevap olay günlüğüne yazılır. Çerçeveleyici taşan satırı bir sonraki LF'ye kadar atar. Eksik/fazla alan, geçersiz ASCII, sayı, durum veya aralıklar reddedilir.
+ASCII, LF (`\n`), cevapta ve simülatör isteklerinde CRLF kabul edilir. LF dahil üst sınır 128 byte. PC `seq,COMMAND[,arg]\n` gönderir. Cihazın cevabı `seq,OK[,payload]\n` veya `seq,ERR,CODE\n` biçimindedir. STM32 kendiliğinden veri göndermez. `seq` 1-65535 aralığında ilerler ve sonra 1'e döner. Başarılı veya reddedilmiş her yeni mantıksal istek sıra numarasını tüketir. Retry aynı paketi ve aynı sıra numarasını kullanır. Eşleşmeyen sıra veya yinelenen cevap olay günlüğüne yazılır. Çerçeveleyici taşan satırı bir sonraki LF'ye kadar atar. Eksik/fazla alan, geçersiz ASCII, sayı, durum veya aralıklar reddedilir.
 
 Native USB CDC seri ayarları nominal 115200, 8N1, akış kontrolü kapalıdır. PC açılışta DTR/RTS'yi False ister ve input/output tamponlarını sıfırlar. Sürücü ve firmware'in fiziksel davranışı ölçülmelidir.
 
 | İstek | Argüman | Başarılı cevap ve davranış |
 |---|---|---|
-| HELLO | — | `seq,OK,SPS,1`. Yeni oturumda çıkışlar sıfır ve kontrol disarmed. Simülatör mevcut fault latch bitlerini korur. |
-| GET | — | Aşağıdaki 12 alanı atomik döndürür. |
-| ARM | — | `seq,OK`. Geçerli sensör, remote, bırakılmış stop ve temiz hata durumu gerekir. |
-| START | — | `seq,OK`. ARMED → RUNNING, iki duty sıfır. |
-| SET_LOAD | 0–1000 | `seq,OK`. RUNNING yük duty, permille. |
-| SET_REF | 0–1000 | `seq,OK`. RUNNING referans duty, permille. |
-| STOP | — | `seq,OK`. Çıkışlar sıfır, latch korunur, idempotent. |
-| CLEAR | — | `seq,OK`. Koşullar sağlanırsa FAULT/ESTOP latch temizlenir ve DISARMED olur. |
-| RESET_E | — | `seq,OK`. Yalnız DISARMED durumunda enerji sayacı sıfırlanır. |
+| HELLO | - | `seq,OK,SPS,1`. Yeni oturumda çıkışlar sıfır ve kontrol disarmed. Simülatör mevcut fault latch bitlerini korur. |
+| GET | - | Aşağıdaki 12 alanı atomik döndürür. |
+| ARM | - | `seq,OK`. Geçerli sensör, remote, bırakılmış stop ve temiz hata durumu gerekir. |
+| START | - | `seq,OK`. ARMED → RUNNING, iki duty sıfır. |
+| SET_LOAD | 0-1000 | `seq,OK`. RUNNING yük duty, permille. |
+| SET_REF | 0-1000 | `seq,OK`. RUNNING referans duty, permille. |
+| STOP | - | `seq,OK`. Çıkışlar sıfır, latch korunur, idempotent. |
+| CLEAR | - | `seq,OK`. Koşullar sağlanırsa FAULT/ESTOP latch temizlenir ve DISARMED olur. |
+| RESET_E | - | `seq,OK`. Yalnız DISARMED durumunda enerji sayacı sıfırlanır. |
 
 `GET` payload sırası
 
@@ -30,9 +30,9 @@ Native USB CDC seri ayarları nominal 115200, 8N1, akış kontrolü kapalıdır.
 | downstream_mW | int32, işaretli yaklaşık giriş gücü mW |
 | energy_mJ | int64, cihazın birikimli enerji hesabı mJ |
 | ref_mV | uint32, RC referans geri okuması mV |
-| limit_mA | 0–250, fiziksel pot limiti mA |
-| load_permille | 0–1000, uygulanmış yük duty |
-| ref_permille | 0–1000, uygulanmış referans duty |
+| limit_mA | 0-250, fiziksel pot limiti mA |
+| load_permille | 0-1000, uygulanmış yük duty |
+| ref_permille | 0-1000, uygulanmış referans duty |
 | state | BOOT, DISARMED, ARMED, RUNNING, FAULT veya ESTOP |
 | fault_bits | uint32 ondalık maske |
 | valid | 0 veya 1, ölçüm snapshot'ı geçerliliği |

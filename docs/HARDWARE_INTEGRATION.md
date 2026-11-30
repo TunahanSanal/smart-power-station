@@ -11,7 +11,7 @@
 | Fiziksel stop ve mod | PB0 / PB1 |
 | Yeşil ve kırmızı LED | PB12 / PB13 |
 
-Tasarımın nominal yükü 5 V ve 22 Ω, tam yük akımı yaklaşık 227 mA'dır. RC referans geri okuması 0–3.3 V nominal referans PWM'den gelir. Pot limiti MCU'da 0–250 mA'dır ve gerçek modda GUI üzerinden yazılamaz. Referans kanalı, yük beslemesini kontrol eden bir regülatör olarak kullanılmaz.
+Tasarımın nominal yükü 5 V ve 22 Ω, tam yük akımı yaklaşık 227 mA'dır. RC referans geri okuması 0-3.3 V nominal referans PWM'den gelir. Pot limiti MCU'da 0-250 mA'dır ve gerçek modda GUI üzerinden yazılamaz. Referans kanalı, yük beslemesini kontrol eden bir regülatör olarak kullanılmaz.
 
 ## Firmware ekibiyle doğrulanacaklar
 

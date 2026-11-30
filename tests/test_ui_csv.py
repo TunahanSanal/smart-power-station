@@ -1,3 +1,4 @@
+from codecs import BOM_UTF8
 import csv
 from dataclasses import replace
 import os
@@ -8,6 +9,7 @@ import pytest
 from PyQt6.QtCore import QLocale, Qt
 from PyQt6.QtWidgets import QFileDialog, QScrollArea, QScrollBar
 
+from powerstation import logging_csv
 from powerstation.config import Config
 from powerstation.controller import View
 from powerstation.logging_csv import HEADER, Recorder
@@ -59,7 +61,7 @@ def test_t01_missing_logo_safe_start(make_window):
     window = make_window(Config(logo_path="missing.svg"))
     assert window.findChild(type(window.link_label), "logoPlate").text() == "ESOGÜ"
     assert window.view.link == Link.DISCONNECTED and window.session is None
-    assert window.cards["avg_mA"].value.text() == "—"
+    assert window.cards["avg_mA"].value.text() == "-"
     assert not any(button.isEnabled() for button in window.actions.values())
 
 
@@ -94,14 +96,16 @@ def test_t14_ui_stale_and_invalid_data(qtbot, make_window):
     running(qtbot, window)
     window.session.inject("stale", True)
     qtbot.waitUntil(lambda: "Geçersiz" in window.cards["avg_mA"].detail.text(), timeout=3000)
-    assert window.cards["avg_mA"].value.text() == "—"
+    assert window.cards["avg_mA"].value.text() == "-"
     assert not window.load_input.isEnabled()
     assert window.actions["STOP"].isEnabled()
     qtbot.waitUntil(lambda: "STALE" in window.pending_label.text(), timeout=3000)
     assert any(point[1] != point[1] for point in window.charts.points[0])
 
 
-def test_t17_csv_file_invalid_rows_units_and_writer_failure(tmp_path):
+@pytest.mark.parametrize("delimiter", [",", ";"])
+def test_t17_csv_file_invalid_rows_units_and_writer_failure(tmp_path, monkeypatch, delimiter):
+    monkeypatch.setattr(logging_csv, "_csv_delimiter", lambda: delimiter)
     path = tmp_path / "Ölçümler.csv"
     notices = []
     recorder = Recorder(lambda *args: notices.append(args))
@@ -110,9 +114,11 @@ def test_t17_csv_file_invalid_rows_units_and_writer_failure(tmp_path):
     recorder.sample(sample(Source.REAL, valid=False))
     recorder.stop()
     assert recorder.close()
-    with path.open(encoding="utf-8", newline="") as handle:
-        header, valid, invalid = list(csv.reader(handle))
+    assert path.read_bytes().startswith(BOM_UTF8)
+    with path.open(encoding="utf-8-sig", newline="") as handle:
+        header, valid, invalid = list(csv.reader(handle, delimiter=delimiter))
     assert tuple(header) == HEADER
+    assert len(valid) == len(invalid) == len(HEADER)
     assert valid[2:10] == ["SIM", "42", "5000", "-114", "-568", "5682", "1650", "250"]
     assert invalid[2:10] == ["REAL", "42", "", "", "", "", "", ""]
     assert invalid[10:] == ["500", "500", "RUNNING", "0", "0"]

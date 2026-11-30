@@ -8,7 +8,7 @@ from PyQt6.QtCore import QObject, Qt, QTimer, pyqtSignal
 from PyQt6.QtGui import QKeySequence, QPixmap, QShortcut
 from PyQt6.QtWidgets import (
     QCheckBox, QComboBox, QFileDialog, QGridLayout, QHBoxLayout, QListWidget,
-    QMainWindow, QPlainTextEdit, QPushButton, QScrollArea, QSpinBox, QVBoxLayout, QWidget,
+    QMainWindow, QPlainTextEdit, QPushButton, QScrollArea, QSizePolicy, QSpinBox, QVBoxLayout, QWidget,
 )
 
 from .. import __version__
@@ -19,7 +19,14 @@ from ..serial_transport import SerialTransport, discover_ports
 from ..simulator import SimulatorTransport
 from .charts import Charts
 from .metrics import enabled_metrics
-from .theme import apply_theme, colors
+from .theme import (
+    BANNER_CONTROL_HEIGHT, BANNER_PORT_WIDTH, FAULT_LINE_HEIGHT, HERO_GROUP_GAP, LOG_SPACING,
+    PAGE_PADDING, READOUT_ROW_GAP,
+    SIM_FAULT_GAP, SIM_FIELD_GAP, SIM_PANEL_GAP, SIM_PANEL_PADDING,
+    Banner, FitToWindow, Switch, apply_theme, bottom_row_stretches,
+    colors, layout_metrics, paint_logo,
+    size_rule, status_chip, style_logo_badge,
+)
 from .widgets import DutyInput, MetricCard, label, layout_for, panel, set_role
 
 logger = logging.getLogger(__name__)
@@ -60,34 +67,52 @@ class MainWindow(QMainWindow):
         self.resize(config.width, config.height)
         apply_theme(self, config.theme)
         outer = QWidget()
-        root = layout_for(outer, margin=0, spacing=0)
-        root.addWidget(self._connection_panel())
+        root = layout_for(outer, margin=PAGE_PADDING, spacing=16)
+        banner = self._connection_panel()
+        banner.setSizePolicy(QSizePolicy.Policy.Preferred, QSizePolicy.Policy.Fixed)
+        root.addWidget(banner)
         self.scroll = QScrollArea()
         self.scroll.setWidgetResizable(True)
+        self.scroll.setVerticalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
+        self.scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarPolicy.ScrollBarAsNeeded)
         root.addWidget(self.scroll, 1)
         page = QWidget()
         page.setObjectName("page")
         self.scroll.setWidget(page)
-        body = layout_for(page, margin=16, spacing=12)
+        body = layout_for(page, margin=0, spacing=20)
         metrics = enabled_metrics(config)
-        self.cards = {metric.key: MetricCard(metric) for metric in metrics}
-        card_row = QHBoxLayout()
-        card_row.setSpacing(8)
-        for card in self.cards.values():
-            card_row.addWidget(card, 1)
-        body.addLayout(card_row)
+        self.cards = {metric.key: MetricCard(metric, config.theme) for metric in metrics}
+        hero = panel()
+        card_row = layout_for(hero, QHBoxLayout, margin=18, spacing=HERO_GROUP_GAP)
+        readouts = QVBoxLayout()
+        layout_metrics(readouts, spacing=READOUT_ROW_GAP)
+        card_row.addStretch()
+        for key, card in self.cards.items():
+            card.setProperty("insideHero", True)
+            if key == "avg_mA":
+                card_row.addWidget(card)
+            else:
+                readouts.addWidget(card)
+        card_row.addLayout(readouts)
+        card_row.setAlignment(readouts, Qt.AlignmentFlag.AlignVCenter)
+        card_row.addStretch()
 
         main = QHBoxLayout()
-        main.setSpacing(12)
-        main.addWidget(self._chart_panel(metrics), 3)
-        main.addWidget(self._control_panel(), 2)
-        body.addLayout(main, 1)
+        layout_metrics(main, spacing=20)
+        main.addWidget(hero, 1)
+        main.addWidget(self._chart_panel(metrics), 1)
+        body.addLayout(main, 13)
         lower = QHBoxLayout()
-        lower.setSpacing(12)
-        lower.addWidget(self._event_panel(), 3)
+        self._bottom_row = lower
+        layout_metrics(lower, spacing=20)
+        control_panel = self._control_panel()
+        event_panel = self._event_panel()
         self.sim_panel = self._simulation_panel()
-        lower.addWidget(self.sim_panel, 2)
-        body.addLayout(lower)
+        lower.addWidget(control_panel)
+        lower.addWidget(self.sim_panel)
+        lower.addWidget(event_panel)
+        self._present_bottom_row(True)
+        body.addLayout(lower, 10)
         self.setCentralWidget(outer)
 
         self.mode.currentIndexChanged.connect(self._mode_changed)
@@ -98,14 +123,15 @@ class MainWindow(QMainWindow):
         self.timer.timeout.connect(self._tick)
         self.timer.start()
         self._render_status()
+        self._fit = FitToWindow(self, root, body, banner)
 
     def _connection_panel(self):
-        widget = QWidget()
-        layout = layout_for(widget, QHBoxLayout, margin=16, spacing=12)
+        widget = Banner(self.config.theme)
+        layout = layout_for(widget, QHBoxLayout, margin=22, spacing=16)
         logo = label("ESOGÜ")
         logo.setObjectName("logoPlate")
         logo.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        logo.setFixedSize(56, 56)
+        style_logo_badge(logo, self.config.theme)
         logo.setAccessibleName("ESOGÜ Mühendislik-Mimarlık Fakültesi logosu")
         pixmap = QPixmap()
         try:
@@ -119,23 +145,25 @@ class MainWindow(QMainWindow):
         except (OSError, ValueError):
             logger.exception("Logo yüklenemedi")
         if not pixmap.isNull():
-            ratio = logo.devicePixelRatioF()
-            edge = round(46 * ratio)
-            scaled = pixmap.scaled(edge, edge, Qt.AspectRatioMode.KeepAspectRatio,
-                                   Qt.TransformationMode.SmoothTransformation)
-            scaled.setDevicePixelRatio(ratio)
-            logo.setPixmap(scaled)
+            logo._logo_source = pixmap
+            paint_logo(logo, 1.0)
         layout.addWidget(logo)
+        divider = label()
+        divider.setObjectName("esoguHeaderDivider")
+        size_rule(divider, "setFixedSize", 1, 72)
+        layout.addWidget(divider, 0, Qt.AlignmentFlag.AlignVCenter)
         identity = QVBoxLayout()
-        identity.setSpacing(2)
-        identity.addWidget(label("Smart Power Station", "title"))
+        layout_metrics(identity, spacing=2)
         university = label("Eskişehir Osmangazi Üniversitesi Mühendislik-Mimarlık Fakültesi", "muted")
+        university.setProperty("eyebrow", True)
         identity.addWidget(university)
+        identity.addWidget(label("Smart Power Station", "title"))
         identity.addWidget(label("Elektrik - Elektronik Mühendisliği", "muted"))
         layout.addLayout(identity, 1)
         connection = QVBoxLayout()
-        connection.setSpacing(4)
+        layout_metrics(connection, spacing=4)
         top = QHBoxLayout()
+        layout_metrics(top, spacing=6)
         self.link_label = label("Bağlantı Kesildi", "muted")
         self.mode = QComboBox()
         self.mode.setAccessibleName("Bağlantı modu")
@@ -143,11 +171,13 @@ class MainWindow(QMainWindow):
         self.mode.addItem("USB CDC", Source.REAL)
         top.addWidget(self.mode)
         top.addStretch()
-        top.addWidget(self.link_label)
+        status = status_chip(self.link_label, self.config.theme)
+        top.addWidget(status)
         connection.addLayout(top)
         bottom = QHBoxLayout()
+        layout_metrics(bottom, spacing=6)
         self.port = QComboBox()
-        self.port.setMinimumWidth(150)
+        size_rule(self.port, "setMinimumWidth", BANNER_PORT_WIDTH)
         self.port.setMinimumContentsLength(12)
         self.port.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
         self.port.setAccessibleName("USB CDC Seri Portu")
@@ -161,35 +191,48 @@ class MainWindow(QMainWindow):
         bottom.addWidget(self.connect_button)
         connection.addLayout(bottom)
         layout.addLayout(connection)
+        controls = self.mode, self.port, self.refresh_ports, self.connect_button, status
+        for control in controls:
+            size_rule(control, "setFixedHeight", BANNER_CONTROL_HEIGHT)
+        widget.configure_controls(layout, identity, logo, divider, top, bottom, controls)
+        self.port.currentIndexChanged.connect(widget.reflow_controls)
         return widget
 
     def _chart_panel(self, metrics):
         widget = panel()
-        layout = layout_for(widget)
+        widget.setProperty("tone", "navy")
+        layout = layout_for(widget, margin=24, spacing=12)
         head = QHBoxLayout()
+        layout_metrics(head, spacing=6)
         head.addWidget(label("Canlı Ölçüm", "section"))
         head.addStretch()
-        head.addWidget(label("Zaman Penceresi", "muted"))
+        layout.addLayout(head)
+        footer = QHBoxLayout()
+        layout_metrics(footer, spacing=8)
+        footer.addWidget(label("Zaman Penceresi", "muted"))
         self.range = QComboBox()
         self.range.setAccessibleName("Grafik Zaman Penceresi")
         for seconds in (10, 30, 60):
             self.range.addItem(f"{seconds} s", seconds)
         self.range.setCurrentIndex(self.range.findData(self.config.graph_seconds))
         self.range.currentIndexChanged.connect(self._set_range)
-        self.pause = QCheckBox("Duraklat")
+        self.pause = Switch("Duraklat", self.config.theme, navy=True)
         self.pause.setToolTip("Yalnızca grafik çizimi durur. Haberleşme ve CSV kaydı sürer.")
         self.pause.toggled.connect(self._pause_chart)
-        head.addWidget(self.range)
-        head.addWidget(self.pause)
-        layout.addLayout(head)
+        footer.addWidget(self.range)
+        footer.addStretch()
+        footer.addWidget(self.pause)
+        layout.addLayout(footer)
         self.charts = Charts(metrics, colors(self.config.theme), self.config.graph_seconds)
-        layout.addWidget(self.charts, 1)
+        layout.insertWidget(1, self.charts, 1)
         return widget
 
     def _control_panel(self):
         widget = panel()
-        layout = layout_for(widget)
+        widget.setProperty("tone", "navy")
+        layout = layout_for(widget, margin=20, spacing=14)
         head = QHBoxLayout()
+        layout_metrics(head, spacing=6)
         head.addWidget(label("Cihaz Kontrolü", "section"))
         head.addStretch()
         self.device_state = label("-", "muted")
@@ -201,10 +244,14 @@ class MainWindow(QMainWindow):
         self.ref_input.apply.connect(lambda value: self._send("SET_REF", value))
         layout.addWidget(self.load_input)
         layout.addWidget(self.ref_input)
+        layout.addStretch()
         row = QHBoxLayout()
+        self._command_row = row
+        layout_metrics(row, spacing=6)
         self.actions = {}
         for command in ("ARM", "START", "CLEAR", "STOP"):
             button = QPushButton(command)
+            button.setProperty("commandKey", True)
             button.clicked.connect(lambda checked=False, cmd=command: self._send(cmd))
             row.addWidget(button, 2 if command == "STOP" else 1)
             self.actions[command] = button
@@ -219,73 +266,83 @@ class MainWindow(QMainWindow):
             self.actions["RESET_E"] = reset
             layout.addWidget(reset)
         self.pending_label = label("Son geçerli veri -", "muted")
+        self.pending_label.setProperty("tabular", True)
         layout.addWidget(self.pending_label)
-        layout.addStretch()
         return widget
 
     def _event_panel(self):
         widget = panel()
-        layout = layout_for(widget)
+        layout = layout_for(widget, margin=20, spacing=LOG_SPACING)
         top = QHBoxLayout()
+        layout_metrics(top, spacing=6)
         top.addWidget(label("Olay günlüğü", "section"))
         top.addStretch()
         self.csv_label = label("CSV kapalı", "muted")
         self.csv_button = QPushButton("CSV kaydet")
         self.csv_button.clicked.connect(self._toggle_csv)
-        top.addWidget(self.csv_label)
         top.addWidget(self.csv_button)
         layout.addLayout(top)
         self.fault_label = QPlainTextEdit("Hata kodu -")
         self.fault_label.setReadOnly(True)
-        self.fault_label.setFixedHeight(44)
+        size_rule(self.fault_label, "setFixedHeight", FAULT_LINE_HEIGHT)
         self.fault_label.setAccessibleName("Cihaz hata kodu ve açıklaması")
         layout.addWidget(self.fault_label)
         self.events = QListWidget()
         self.events.setUniformItemSizes(True)
-        self.events.setMinimumHeight(48)
-        self.events.setMaximumHeight(80)
+        size_rule(self.events, "setMinimumHeight", 48)
         self.events.setAccessibleName("Zaman damgalı olay günlüğü")
-        layout.addWidget(self.events)
+        layout.addWidget(self.events, 1)
         self.version = label(f"Uygulama {__version__}  ·  Protokol SPS v1", "muted")
-        layout.addWidget(self.version)
+        footer = QVBoxLayout()
+        layout_metrics(footer, spacing=3)
+        footer.addWidget(self.csv_label)
+        footer.addWidget(self.version)
+        layout.addLayout(footer)
         return widget
 
     def _simulation_panel(self):
         widget = panel()
-        layout = layout_for(widget)
+        layout = layout_for(widget, margin=SIM_PANEL_PADDING, spacing=SIM_PANEL_GAP)
         layout.addWidget(label("Simülasyon · İdeal model", "section"))
         fields = QGridLayout()
-        fields.setSpacing(6)
+        layout_metrics(fields, spacing=SIM_FIELD_GAP)
         for i, (name, text) in enumerate((
             ("stop", "Fiziksel stop"), ("local", "Yerel mod"),
             ("stale", "Sensör kesintisi"), ("overcurrent", "Aşırı akım"),
         )):
-            checkbox = QCheckBox(text)
+            checkbox = Switch(text, self.config.theme)
+            checkbox.setLayoutDirection(Qt.LayoutDirection.RightToLeft)
+            checkbox.setProperty("settingRow", True)
             checkbox.toggled.connect(lambda value, key=name: self._inject(key, value))
-            fields.addWidget(checkbox, i // 2, i % 2)
-        fields.addWidget(label("Pot limiti", "muted"), 2, 0)
+            fields.addWidget(checkbox, i, 0, 1, 2)
+        fields.addWidget(label("Pot limiti", "muted"), 4, 0)
         self.sim_limit = QSpinBox()
         self.sim_limit.setRange(0, 250)
         self.sim_limit.setValue(250)
         self.sim_limit.setSuffix(" mA")
         self.sim_limit.setAccessibleName("Simülasyon pot akım limiti")
         self.sim_limit.valueChanged.connect(lambda value: self._inject("limit", value))
-        fields.addWidget(self.sim_limit, 2, 1)
-        fields.addWidget(label("Cevap gecikmesi", "muted"), 3, 0)
+        self.sim_limit.setAlignment(Qt.AlignmentFlag.AlignRight)
+        fields.addWidget(self.sim_limit, 4, 1)
+        fields.addWidget(label("Cevap gecikmesi", "muted"), 5, 0)
         sim_delay = QSpinBox()
         sim_delay.setRange(0, 1000)
         sim_delay.setSuffix(" ms")
         sim_delay.setAccessibleName("Simülasyon cevap gecikmesi")
         sim_delay.valueChanged.connect(lambda value: self._inject("delay", value / 1000))
-        fields.addWidget(sim_delay, 3, 1)
+        sim_delay.setAlignment(Qt.AlignmentFlag.AlignRight)
+        fields.addWidget(sim_delay, 5, 1)
         self.sim_delay = sim_delay
         layout.addLayout(fields)
-        row = QHBoxLayout()
-        for name, text in (("unplug", "Kopar"), ("timeout", "Timeout"),
-                           ("malformed", "Bozuk paket"), ("duplicate", "Yinelenen")):
+        row = QGridLayout()
+        layout_metrics(row, spacing=SIM_FAULT_GAP)
+        for index, (name, text) in enumerate((
+            ("unplug", "Kopar"), ("timeout", "Timeout"),
+            ("malformed", "Bozuk paket"), ("duplicate", "Yinelenen"),
+        )):
             button = QPushButton(text)
             button.clicked.connect(lambda checked=False, key=name: self._inject(key, True))
-            row.addWidget(button)
+            row.addWidget(button, index // 2, index % 2)
         layout.addLayout(row)
         return widget
 
@@ -489,6 +546,7 @@ class MainWindow(QMainWindow):
         self.connect_button.setEnabled(not self.switching and (live or not real or bool(self.port.currentData())))
         if self.sim_panel.isHidden() != real:
             self.sim_panel.setVisible(not real)
+            self._present_bottom_row(not real)
         self.sim_panel.setEnabled(live and not self.switching)
         data = sample.telemetry if has_snapshot else None
         self.device_state.setText(str(data.state) if data else "-")
@@ -517,6 +575,13 @@ class MainWindow(QMainWindow):
         if self.fault_label.toPlainText() != message:
             self.fault_label.setPlainText(message)
         set_role(self.fault_label, "danger" if message != "Hata kodu -" else "muted")
+
+    def _present_bottom_row(self, simulation_visible):
+        for column, stretch in enumerate(bottom_row_stretches(simulation_visible)):
+            self._bottom_row.setStretch(column, stretch)
+        for index in range(self._command_row.count()):
+            stretch = (2 if index == 3 else 1) if simulation_visible else (13 if index == 3 else 10)
+            self._command_row.setStretch(index, stretch)
 
     def closeEvent(self, event):
         if not self.shutting_down:

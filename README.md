@@ -1,54 +1,54 @@
 # Smart Power Station
 
-**STM32 USB CDC ve yerel simülasyon için masaüstü kontrol paneli**
+**STM32 USB CDC ve donanımsız simülasyon için Windows kontrol paneli**
 
-Smart Power Station, Eskişehir Osmangazi Üniversitesi Mühendislik-Mimarlık Fakültesi Elektrik-Elektronik Mühendisliği gömülü sistemler projesidir. Python ve PyQt6 ile geliştirilen masaüstü uygulaması ile STM32F411CE tabanlı kart için STM32CubeIDE projesi aynı depoda yer alır.
+Smart Power Station, Eskişehir Osmangazi Üniversitesi Mühendislik-Mimarlık Fakültesi Elektrik-Elektronik Mühendisliği gömülü sistemler projesidir. PyQt6 masaüstü uygulaması ve STM32F411CE için STM32CubeIDE firmware projesi aynı depoda yer alır.
 
-![Smart Power Station masaüstü uygulaması, USB CDC oturumu ve canlı akım grafiği](sample.jpeg)
+## Ekran görüntüleri
 
-*Örnek ekran, USB CDC üzerinden bir oturumu gösterir. Bu firmware fazında kart telemetri değerlerini sanal modelden üretir. Ekrandaki değerler fiziksel sensör ölçümü olarak yorumlanmamalıdır.*
+### Simülasyon
 
-## Neler yapabilirsiniz?
+![Smart Power Station simülasyon modunda çalışırken akım göstergesi, canlı grafik ve cihaz kontrolleri](sample_sim.png)
 
-- Gerilim, ortalama akım, güç ve referans değerlerini takip edebilir, canlı grafikleri inceleyebilirsiniz.
-- Yük ve referans görev oranlarını ayrı ayrı ayarlayabilir, ARM, START, STOP ve CLEAR komutlarını kullanabilirsiniz.
-- Ham telemetriyi CSV olarak kaydedebilir, bağlantı ve cihaz olaylarını günlükten izleyebilirsiniz.
-- Donanımsız simülasyonda çalışabilir veya kartla SPS v1 üzerinden USB CDC oturumu kurabilirsiniz.
+Yük ve referans PWM değerlerini kart bağlamadan deneyebilir, ölçümlerin grafikteki değişimini izleyebilirsiniz.
 
-## Windows’ta hızlı başlangıç
+### USB CDC
 
-Python **3.12** kurulu bir Windows bilgisayarda [`baslat.bat`](baslat.bat) dosyasını açın. İlk çalıştırma yerel Python ortamını hazırlar ve bağımlılıkları kurar. Önceden indirilmemiş paketler için internet gerekir.
+![Smart Power Station USB CDC modunda, bağlantı kurulmadan önceki kontrol paneli](sample_real.png)
 
-1. **Simülasyon** modunu seçin ve **Bağlan** düğmesine basın.
-2. **ARM** ve ardından **START** düğmesine basın.
-3. Bir yük veya referans değeri girin ve ilgili **Uygula** düğmesine basın.
-4. Oturumu durdurmak için **STOP** düğmesini veya **F12** tuşunu kullanın.
+Bu ekran, COM portu seçilmeden önceki durumu gösterir. Bu depodaki firmware kartla USB CDC üzerinden haberleşir ve telemetriyi sanal modelden üretir. Fiziksel sensör ölçümü ve yük sürüşü bu firmware sürümünün kapsamı dışındadır.
 
-## STM32 firmware
+## Özellikler
 
-1. `SmartPowerStation/` klasörünü STM32CubeIDE’ye mevcut proje olarak içe aktarın.
-2. Projeyi derleyin ve [firmware başlangıç belgesindeki](SmartPowerStation/BASLA.md) kart yükleme adımlarını izleyin.
-3. STM32’yi USB veri kablosuyla bağlayın. Masaüstü uygulamasında **USB CDC** modunu seçin, COM port listesini yenileyin ve kartın portuna bağlanın.
+- Bus gerilimi, ortalama akım, güç, RC referansı ve fiziksel limitin tek ekranda takibi.
+- Zaman penceresi seçilebilen canlı grafikler ve pencere yüksekliğine uyum sağlayan ESOGÜ arayüzü.
+- Bağımsız yük ve referans PWM ayarları, ARM, START, STOP ve CLEAR komutları.
+- Yerel simülasyonda fiziksel stop, yerel mod, sensör kesintisi ve aşırı akım senaryoları.
+- Olay günlüğü ve Windows bölgesel ayarlarının liste ayırıcısını kullanan UTF-8 CSV dışa aktarımı.
 
-Bu firmware fazında USB CDC taşıması kart üzerinde çalışır ve telemetriyi sanal model oluşturur. Fiziksel sensörler ve yük sürüşü sonraki donanım fazına aittir. Bu fazı denerken fiziksel yük bağlamayın.
+## Windows'ta hızlı başlangıç
 
-## Depo yapısı
+1. **Python 3.12** kurun ve depo kökünden [`baslat.bat`](baslat.bat) dosyasını açın. İlk çalıştırmada yerel Python ortamı hazırlanır ve bağımlılıklar kurulur.
+2. **Simülasyon** modunda **Bağlan** düğmesine basın. **ARM** ve **START** ile oturumu başlatın.
+3. Yük ve referans değerlerini girin. İlgili **Uygula** düğmelerini kullanın.
+4. Oturumu **STOP** veya **F12** ile durdurun.
+
+## STM32 ile USB CDC
+
+[STM32CubeIDE projesini](SmartPowerStation/) içe aktarın ve [firmware başlangıç belgesindeki](SmartPowerStation/BASLA.md) derleme ve yükleme adımlarını izleyin. Kartı USB veri kablosuyla bağladıktan sonra uygulamada **USB CDC** modunu seçin, port listesini yenileyin ve kartın COM portuna bağlanın.
+
+## Depo yapısı ve belgeler
 
 | Yol | İçerik |
 | --- | --- |
-| [`src/powerstation/`](src/powerstation) | Masaüstü uygulaması, SPS v1 ve yerel simülatör |
-| [`SmartPowerStation/`](SmartPowerStation) | STM32CubeIDE projesi, CubeMX `.ioc`, firmware ve host doğrulama dosyaları |
-| [`tests/`](tests) | Python otomatik testleri |
-| [`docs/`](docs) | Protokol, entegrasyon ve test belgeleri |
+| [`src/powerstation/`](src/powerstation/) | Masaüstü uygulaması, SPS v1 haberleşmesi ve yerel simülatör |
+| [`SmartPowerStation/`](SmartPowerStation/) | STM32 firmware, CubeMX ayarları ve host doğrulama dosyaları |
+| [`tests/`](tests/) | Protokol, simülatör ve masaüstü uygulaması için otomatik testler |
+| [`docs/`](docs/) | [SPS v1 protokolü](docs/PROTOCOL.md), [donanım entegrasyonu](docs/HARDWARE_INTEGRATION.md), [tema](docs/THEME.md) ve [test raporu](docs/TEST_REPORT.md) |
 
-## Teknik belgeler
+## Testleri çalıştırma
 
-- [SPS v1 protokolü](docs/PROTOCOL.md)
-- [Firmware kurulumu ve doğrulama adımları](SmartPowerStation/BASLA.md)
-- [Donanım entegrasyon notları](docs/HARDWARE_INTEGRATION.md)
-- [Masaüstü test raporu](docs/TEST_REPORT.md)
-
-### Masaüstü testlerini çalıştırma
+İlk başlatma yerel Python ortamını hazırladıktan sonra depo kökünde çalıştırın.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
