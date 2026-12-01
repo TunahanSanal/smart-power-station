@@ -1,0 +1,7 @@
+Native GCC syntax-only check using bundled STM32F411 HAL/CMSIS/USB headers: PASS (exit 0).
+Files: Core/Src/app.c, Core/Src/adc.c, Core/Src/stm32f4xx_it.c.
+Host compiler emitted HAL header unsigned long width warnings (64-bit host vs 32-bit target); no C syntax errors.
+Host GCC -Wall -Wextra -Werror: PASS.
+Host AddressSanitizer + UndefinedBehaviorSanitizer: PASS.
+Original Python protocol.py/models.py from Embedded_Systems.zip: 61 responses / 19 GET accepted.
+ARM GCC and STM32CubeIDE unavailable; target build/link/flash and physical validation not performed.

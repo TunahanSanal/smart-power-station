@@ -1,3 +1,5 @@
+#ifndef HOST_MAIN_H
+#define HOST_MAIN_H
 #include <stdint.h>
 typedef int GPIO_PinState;
 #define GPIO_PIN_SET 1
@@ -21,18 +23,25 @@ typedef int GPIO_PinState;
 #define HAL_OK 0
 #define TIM_CHANNEL_1 1
 #define TIM_CHANNEL_2 2
-#define TIM2 2
-#define __HAL_TIM_SET_COMPARE(a,b,c) ((void)0)
+#define TIM_EGR_UG 1U
 #define __DMB() ((void)0)
 #define __disable_irq() ((void)0)
 #define __get_PRIMASK() 0U
 #define __set_PRIMASK(x) ((void)(x))
 typedef struct {int Pin, Mode, Pull, Speed;} GPIO_InitTypeDef;
-typedef struct {int Instance;} TIM_HandleTypeDef;
+typedef struct {uint32_t ARR, CCR1, CCR2, EGR;} TIM_TypeDef;
+typedef struct {TIM_TypeDef *Instance;} TIM_HandleTypeDef;
+extern TIM_TypeDef timer2, timer3;
+#define TIM2 (&timer2)
+#define __HAL_TIM_SET_COMPARE(h,c,v) do { if((c)==TIM_CHANNEL_1)(h)->Instance->CCR1=(v);else (h)->Instance->CCR2=(v); }while(0)
+#define __HAL_TIM_GET_AUTORELOAD(h) ((h)->Instance->ARR)
 uint32_t HAL_GetTick(void);
 int HAL_TIM_Base_Start_IT(TIM_HandleTypeDef*);
+int HAL_TIM_PWM_Start(TIM_HandleTypeDef*,uint32_t);
 void Error_Handler(void);
 void HAL_GPIO_Init(int,GPIO_InitTypeDef*);
 void HAL_GPIO_WritePin(int,int,int);
 void HAL_GPIO_TogglePin(int,int);
 int HAL_GPIO_ReadPin(int,int);
+extern TIM_HandleTypeDef htim2,htim3;
+#endif

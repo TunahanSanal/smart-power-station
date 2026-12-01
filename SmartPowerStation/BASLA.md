@@ -1,36 +1,82 @@
-# Smart Power Station - Faz 1 / USB CDC + STM32 sanal ölçümleri
+# Smart Power Station — Aşama 4 + 5 (ADC/DMA ve PWM/RC)
 
-Bu proje yüklediğiniz SmartPowerStation.zip üzerinden hazırlanmıştır. Python uygulamasının src/powerstation/protocol.py, simulator.py, models.py ve serial_transport.py kaynakları referans alınmıştır. Python dosyaları değiştirilmedi. Bu bir fiziksel sensör firmware'i değildir. Arayüzde USB CDC / Real seçeneği bağlantının gerçek olduğunu gösterir; 5 V, akım, güç, enerji ve referans değerleri sentetiktir. Fiziksel ölçüm gibi raporlamayın.
+Kaynak: Kullanıcının gönderdiği `SmartPowerStation(2).zip`. Aşama 0–3'te fiziksel olarak denenmiş USB CDC, LED, ESTOP, MODE ve durum makinesi korunarak genişletildi. Bu paket sadece STM32 projesidir; Python uygulamasında değişiklik yoktur. SPS v1 komutları ve 12 alanlı GET formatı aynıdır.
 
-## Kurulum (Windows / STM32CubeIDE)
-1. Mevcut projenizin yedeğini alın. ZIP'i yeni klasöre çıkarın. Aynı adlı eski proje workspace içinde açıksa kapatın veya yeni workspace seçin. Eski dosyaları silmeyin.
-2. File > Import > General > Existing Projects into Workspace > Select root directory: çıkarılan SmartPowerStation klasörü > Finish.
-3. Project > Build Project (Ctrl+B). İlk aşamada .ioc yeniden üretmeniz gerekmiyor. Console 0 errors göstermeli. Bu ortamda ARM GCC bulunmadığından hedef derleme/link ve fiziksel karta yükleme yapılmadı.
-4. Kart USB-C'den beslenirken ST-Link SWDIO, SWCLK, GND bağlı olmalı. ST-Link'in besleme çıkışını paralel bağlamayın; varsa VTref modeline uygun bağlanır. 25 MHz fiziksel kristali teyit edin.
-5. Debug as STM32 C/C++ Application veya Run as STM32 C/C++ Application. Debug modunda main() başında durursa Resume (F8). ST-Link flash içindir; USB-C uygulama haberleşmesi içindir.
-6. Windows Aygıt Yöneticisi > Bağlantı Noktaları altında USB Serial Device (COMx) beklenir. Mevcut Python uygulamanızı baslat.bat ile açın; USB CDC seçin, doğru COM portu seçin, bağlanın. Başka terminal uygulamasına ihtiyaç yoktur. Host DTR/RTS kapalı açar; firmware DTR şart koşmaz. Baud ayarı CDC line coding 115200 8N1 ile uyumludur.
+## 1. CubeIDE kurulumu
 
-## Uygulama testi
-- HELLO: `1,OK,SPS,1` (seq değişebilir). GET: DISARMED, 5000 mV, 0 mA, 0 mW, limit 250 mA, valid=1 (sanal model geçerli).
-- ARM -> ARMED; START -> RUNNING. Load %50 -> 114 mA, 568 mW. Ref %100 -> yaklaşık 50-100 ms içinde 3300 mV. 50% sabit yükte 10 saniye yaklaşık 5682 mJ = 5.682 J.
-- STOP -> DISARMED, load ve ref duty sıfır; referans sanal RC zaman sabiti 10 ms ile söner. RESET_E yalnızca DISARMED.
-- Watchdog: Kart beslemesi devam ederken geçerli komut gelmezse 2 s sonra FAULT bit 2. Normal GUI disconnect STOP gönderirse watchdog değil DISARMED beklenir. USB reset/yeniden yapılandırma da disarm eder. CLEAR ardından yeniden ARM/START gerekir.
-- Board LED yaklaşık 500 ms'de bir toggle. Dahili LED kart revizyonuna bağlıdır.
-- Fiziksel stop ve mod girişleri pull-up ile hazırlanmıştır; butonlar henüz yok. Fiziksel yük bağlamayın. Sanal limit 250 mA sabit, gerçek ADC okunmaz. Simülasyon enjeksiyon paneli Python simülatörüne özgüdür, USB CDC modunda çalışması beklenmez.
+1. ZIP'i yeni bir klasöre çıkar. Mevcut çalışan GitHub sürümünü ve eski proje klasörünü koru.
+2. Aynı isimli proje açık ise yeni workspace kullan: File > Switch Workspace > Other. File > Import > General > Existing Projects into Workspace; `SmartPowerStation` klasörünü seç, Finish.
+3. `.ioc` ayarları ve üretilmiş C kaynakları güncellenmiştir. İlk açılışta **Generate Code yapma**; Project > Clean (gerekirse), ardından Build Project (Ctrl+B). Eski Debug objeleri bilerek ZIP'e konmamıştır. 0 errors beklenir; bu ortamda ARM GCC/CubeIDE yok, gerçek hedef derleme/link yapılmadı.
+4. ST-Link üzerinden flash et. Kartı USB-C ile beslerken ST-Link besleme çıkışını paralel bağlama. Yalnız doğru SWDIO/SWCLK/GND ve modele uygun VTref bağlantısı. Çalışan önceki programlama yöntemini koru. Debug main() başında duruyorsa F8 (Resume).
+5. PC uygulamasında mevcut USB CDC/COM portuna bağlan. HELLO yine `seq,OK,SPS,1` döndürür. ST-Link programlayıcıdır, veri USB-C'den gider.
 
-## Değişiklikler
-- Core/Inc/app.h, Core/Src/app.c: SPS v1, 1024 bayt RX ring, 128 bayt frame, duplicate cache, nonblocking CDC TX, state machine, virtual plant, energy, watchdog, stop/mode, TIM2 callback.
-- Core/Src/main.c: SPS_Init ve SPS_Poll, USER CODE blokları.
-- USB_DEVICE/App/usbd_cdc_if.c: RX hook, TX completion, class init/deinit hook, line coding ve NULL guard.
-- SmartPowerStation.ioc, Core/Src/gpio.c, Core/Src/stm32f4xx_it.c, Core/Inc/stm32f4xx_it.h: PB0 EXTI0 NVIC eksikliği giderildi.
-- TIM3 kanalları başlatılmaz, PA6/PA7 çalışma anında GPIO low olarak zorlanır. ADC DMA başlatılmaz, I2C sensör transferi yapılmaz. CubeMX ayarları sonraki faza hazır bırakıldı. Orijinal ADC'de gereksiz injected conversion ayarları ve EOC_SINGLE_CONV var; gerçek ölçüm fazından önce temizlenmeli. DMA Continuous Requests zaten ENABLE.
-- Watchdog yazılımsal, bağımsız IWDG değil. Gerçek aşırı akım/stale sensör güvenliği henüz yok. Sabit 250 mA limit ve 22 ohm ideal modelde 227 mA azami akım nedeniyle normal komutlarla aşırı akım oluşmaz. Gerçek sensör kalibrasyonu ve PWM sürüşü ayrı fazdır.
-- Protokol farkı: yeni HELLO aynı seq ile farklı komutun cache'ine rastlarsa güvenli oturum başlangıcı için kabul edilir. Geçersiz ASCII/NUL veya taşmış paketler atılır; tüm hata köşe durumları eşdeğerlik testinden geçirilmedi.
+## 2. Donanım — önce Aşama 4, sonra Aşama 5
 
-## Doğrulama
-validation/host_results.txt: gerçek app.c, PC GCC ve taklit HAL/CDC ile 20 istek; Python'un özgün decode_response/decode_get fonksiyonlarıyla yanıt kontrolü. ARM derlemesi, USB enumeration, fiziksel timer/EXTI, Windows COM ve gerçek GUI entegrasyonu yapılmadı. Host testi yeniden çalıştırma (GCC):
+Her bağlantı değişikliğinde USB ve ST-Link beslemesini kes. Harici 5 V, INA219, OLED, MOSFET ve yük bağlama. Aşama 2/3'ün LED ve buton/jumper bağlantılarını koru. PA6 GPIO low, TIM3_CH1 başlatılmıyor.
+
+### Aşama 4 — RV1
+
+- 10 kΩ lineer potun dış uçları 3V3 ve ortak GND, orta uç (wiper) PA0 (A0).
+- Enerji kapalıyken dış uçların toplam direncini kontrol et. LED'lerde kullanılan seri dirençleri değiştirme.
+- Aşama 5 henüz kurulmadıysa PA1'i geçici 10 kΩ üzerinden GND'ye bağlamak, boşta ADC girişini önler. Bu sırada PA7'ye hiçbir şey bağlama ve referans PWM'ini %0 bırak. Aşama 5'te geçici PA1 direncini sök.
+- Potu çevirirken GUI'deki fiziksel limit, DISARMED durumunda bile güncellenmeli. Potun ölçüm zinciri, gerçek akım koruması değildir; yük hâlâ sanal.
+
+| Nominal PA0 | ADC ham (yaklaşık) | Limit (yaklaşık) |
+|---|---:|---:|
+| 0 V | 0 | 0 mA |
+| 0.825 V | 1024 | 62–63 mA |
+| 1.650 V | 2048 | 125 mA |
+| 2.475 V | 3071 | 187–188 mA |
+| 3.300 V | 4095 | 250 mA |
+
+Multimetre ile PA0-GND ölç. `adc_pot_raw` ve `adc_ref_raw` statik volatile değişkenleri CubeIDE Live Expressions/Expressions içinde gözlenebilir (debug durdurulursa zamanlama geçersiz olur). Gerçek VDDA 3.3 V nominalinden farklı olabilir; limit rasyometrik, ref_mV hesabı nominal 3300 mV. Ölçülen VDDA'yı kullanarak karşılaştır.
+
+### Aşama 5 — R4/C1
+
+```
+PA7 (A7) ---- R4 10k ----+---- PA1 (A1)
+                        |
+                       C1 1uF (tercihen seramik, kutupsuz)
+                        |
+                       GND
+```
+
+PA1, direncin PWM çıkışı tarafına değil, kondansatörün üst ucuna bağlanır. C1'in diğer ucu GND. Geçici PA1-GND direnci varsa kaldır; kalırsa gerilim bölücü oluşturur. RC düğümüne harici besleme veya yük bağlama. Multimetre DC V modunda, siyah prob GND, kırmızı PA1. Önce besleme kapalıyken hatları kontrol et.
+
+ARM -> START -> SET_REF Apply; SET_LOAD %0 bırak. Her noktadan sonra 100–200 ms bekle. Nominal RC tau=10 ms, fc=15.9 Hz. PWM 10 kHz; %50 ideal ripple yaklaşık 8.25 mVpp. Multimetre ortalamayı, ADC ise örneklenen gerçek düğümü okur; senkron örnekleme ve VDDA toleransı fark yaratabilir.
+
+| PWM | CCR2 | Nominal PA1 |
+|---:|---:|---:|
+| 0% | 0 | 0 V |
+| 25% | 2400 | 0.825 V |
+| 50% | 4800 | 1.650 V |
+| 75% | 7200 | 2.475 V |
+| 100% | 9600 | 3.300 V |
+
+STOP: CCR2=0 hemen, PA7 aktif LOW, PA1 kondansatör üzerinden üstel olarak boşalır. 100 ms sonra yaklaşık sıfır beklenir. ESTOP, LOCAL moda geçiş, watchdog ve link değişiminde de referans kesilir. CLEAR otomatik tekrar başlatmaz. Yazılım watchdog'u 2 s, bağımsız donanım IWDG değildir.
+
+## 3. Teknik değişiklikler
+
+- `Core/Src/app.c`: ADC1 circular DMA başlatılır, 32 adet halfword tampon (16 PA0/PA1 çifti). Her yarım/tam DMA callback'inde tamamlanmış sekiz çift ortalanır. Atomik snapshot ile PA0 -> 0–250 mA, PA1 -> 0–3300 mV. 1 kHz TIM2 TRGO ile örnekleme. Yaklaşık 8 ms snapshot güncellemesi. DMA başlamadan TIM2 başlatılmaz.
+- ADC tazeliği 100 ms. İlk örnek gelmeden ARM engellenir; veri kesilirse fault bit 8, valid=0 ve PWM kesilir. Taze veri geri gelirse CLEAR mümkün; HAL ADC/DMA hatası (overrun dahil) reboot gerektirir. Floating analog giriş veya kopuk potu otomatik teşhis etmez. GUI'nin eski bit 8 açıklamasında I2C de geçebilir; bu aşamada ADC hatasıdır.
+- TIM3_CH2 PA7 AF2 10 kHz PWM1, 0..1000 permille -> CCR2 0..9600. Preload, güvenli kapatma için zero compare + UG update. EXTI acil stop ve ADC hata callback'i referansı hemen sıfırlar. PA6 GPIO push-pull LOW, CH1 başlatılmaz. Komutlar mevcut RUNNING/REMOTE interlock'undan geçer.
+- `Core/Src/adc.c`, `.ioc`: kullanılmayan injected conversion ayarları kaldırıldı, EOC sequence ve ADC global IRQ eklendi. ADC clock /4, 12 bit, 144 cycle, regular ranks ve DMA yapılandırması aynen korundu. TIM2/TIM3 clock ve pin atamaları değişmedi.
+- `Core/Src/stm32f4xx_it.c`, `Core/Inc/stm32f4xx_it.h`: ADC_IRQHandler HAL ADC handler'a yönlendirilir.
+- USB, main.c, GPIO, TIM, DMA, I2C kaynakları ve HAL kütüphanesi orijinaldir. Python dosyaları değiştirilmedi.
+
+## 4. Ölçüm kapsamı ve kalan işler
+
+Bu firmware **karma telemetri** üretir: PA0 limit ve PA1 ref ölçümleri gerçek; 5 V bus, yük akımı, güç, enerji ve yük duty simülasyondur. GUI'nin USB CDC/Real etiketi yalnız bağlantıyı ifade eder. SPS v1 tek `valid` bitine sahiptir ve bu aşamada ADC snapshot tazeliği için kullanılır; sentetik akım/güç fiziksel ölçüm değildir. Bu nedenle gerçek güç ölçümü veya aşırı akım koruması olarak raporlanmamalıdır. Pot limiti gerçek yük kesmesini henüz sürmez. OLED, INA219, MOSFET ve gerçek güç güvenliği sonraki aşamadır. Python'da etiket iyileştirmesi ileride önerilir; bu iki aşamanın kontrolü için protokol değişikliği gerekmez.
+
+## 5. Doğrulama ve regresyon
+
+`validation/host_results.txt`: gerçek app.c + PC GCC + taklit HAL/CDC ile 61 istek/cevap assertion'ı (19 GET). Orijinal Python `decode_response` ve `decode_get` bunları kabul etti. Host testleri ayrıca CH1'in açılmaması, PA6 GPIO low, ADC/DMA başlangıç sırası, DMA yarım/tam tampon, sekiz örnek ortalaması, PWM karşılaştırma değerleri, ESTOP, MODE, link reseti, stale, watchdog ve ADC error davranışını assert eder. AddressSanitizer/UndefinedBehaviorSanitizer host testi geçti. Gerçek ST HAL/CMSIS başlıkları ile değişen C dosyaları GCC syntax kontrolünden geçti (host mimarisi nedeniyle HAL başlıklarında 64-bit/32-bit uyarıları olabilir).
+
+Tekrar host testi (GCC, Linux):
 
 ```sh
-gcc -std=c11 -Ivalidation/host -ICore/Inc Core/Src/app.c validation/host/test.c -o host_test
+gcc -std=c11 -Wall -Wextra -Werror -Ivalidation/host -ICore/Inc Core/Src/app.c validation/host/test.c -o host_test
 ./host_test
 ```
+
+**Fiziksel kart testi, CubeIDE ARM derleme/link, CubeMX yeniden kod üretimi ve osiloskop/multimetre doğrulaması bu ortamda yapılmadı.** Önce Aşama 4 testlerini bitir, sonra RC'yi kur. Her aşamadan sonra LED/ESTOP/MODE regresyonlarını tekrarla. ADC hatasında D2 yanar veya ARM reddedilirse kabloyu/rank/DMA ayarını ve CubeIDE Console'u kontrol et. Gerçek donanım PASS ancak kart üzerinde ölçülerek verilebilir.
