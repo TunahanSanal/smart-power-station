@@ -1,0 +1,17 @@
+../Core/Src/sps_devices.c:26:13:due	16	static
+../Core/Src/sps_devices.c:27:16:round_signed	56	static
+../Core/Src/sps_devices.c:28:6:SPS_INA_Decode	64	static
+../Core/Src/sps_devices.c:37:13:done	16	static
+../Core/Src/sps_devices.c:40:6:HAL_I2C_MemTxCpltCallback	16	static
+../Core/Src/sps_devices.c:41:6:HAL_I2C_MemRxCpltCallback	16	static
+../Core/Src/sps_devices.c:42:6:HAL_I2C_MasterTxCpltCallback	16	static
+../Core/Src/sps_devices.c:43:6:HAL_I2C_ErrorCallback	16	static
+../Core/Src/sps_devices.c:46:13:start	40	static
+../Core/Src/sps_devices.c:56:13:recover	24	static,ignoring_inline_asm
+../Core/Src/sps_devices.c:68:13:ina_fail	16	static
+../Core/Src/sps_devices.c:69:13:oled_fail	16	static
+../Core/Src/sps_devices.c:74:13:text_line	32	static
+../Core/Src/sps_devices.c:85:13:render	80	static
+../Core/Src/sps_devices.c:97:6:SPS_DevicesInit	8	static
+../Core/Src/sps_devices.c:100:17:SPS_Measure	24	static
+../Core/Src/sps_devices.c:101:6:SPS_DevicesPoll	48	static

@@ -1,0 +1,59 @@
+Windows fatal exception: code 0x8001010d
+
+Thread 0x00002b54 (most recent call first):
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 359 in wait
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 369 in run
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 1012 in run
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 1075 in _bootstrap_inner
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 1032 in _bootstrap
+
+Thread 0x0000112c (most recent call first):
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 359 in wait
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 390 in wait_for
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\logging_csv.py", line 71 in _run
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 1012 in run
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 1075 in _bootstrap_inner
+  File "C:\Users\TUNAHAN\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\threading.py", line 1032 in _bootstrap
+
+Current thread 0x0000547c (most recent call first):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pytestqt\qt_compat.py", line 161 in exec
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pytestqt\wait_signal.py", line 51 in wait
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pytestqt\qtbot.py", line 459 in wait
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pytestqt\qtbot.py", line 552 in waitUntil
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\tests\test_ui_csv.py", line 42 in on_sim
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\tests\test_ui_csv.py", line 46 in running
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\tests\test_ui_csv.py", line 192 in test_t21_layout_scroll_focus_and_readability
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\python.py", line 157 in pytest_pyfunc_call
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\python.py", line 1671 in runtest
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\runner.py", line 178 in pytest_runtest_call
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\runner.py", line 246 in <lambda>
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\runner.py", line 344 in from_call
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\runner.py", line 245 in call_and_report
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\runner.py", line 136 in runtestprotocol
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\runner.py", line 117 in pytest_runtest_protocol
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\main.py", line 367 in pytest_runtestloop
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\main.py", line 343 in _main
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\main.py", line 289 in wrap_session
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\main.py", line 336 in pytest_cmdline_main
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_callers.py", line 121 in _multicall
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_manager.py", line 120 in _hookexec
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pluggy\_hooks.py", line 512 in __call__
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\config\__init__.py", line 175 in main
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\_pytest\config\__init__.py", line 201 in console_main
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\pytest\__main__.py", line 9 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+...                                                                      [100%]
+3 passed, 15 deselected in 7.38s

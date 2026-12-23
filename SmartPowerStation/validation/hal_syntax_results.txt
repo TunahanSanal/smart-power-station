@@ -1,0 +1,1 @@
+PASS: 5 changed C translation units with actual STM32 HAL/CMSIS headers (host GCC syntax; unused generated parameters and host pointer-width diagnostics excluded)

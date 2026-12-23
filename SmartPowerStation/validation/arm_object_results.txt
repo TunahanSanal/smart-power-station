@@ -1,0 +1,23 @@
+PASS Core/Src/app.c
+PASS Core/Src/sps_devices.c
+PASS Core/Src/main.c
+PASS Core/Src/stm32f4xx_it.c
+PASS Core/Src/adc.c
+PASS Core/Src/tim.c
+PASS Core/Src/dma.c
+PASS Core/Src/gpio.c
+PASS Core/Src/i2c.c
+PASS USB_DEVICE/Target/usbd_conf.c
+PASS USB_DEVICE/App/usbd_cdc_if.c
+/tmp/sps_armobjs/adc.o:          ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/app.o:          ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/dma.o:          ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/gpio.o:         ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/i2c.o:          ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/main.o:         ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/sps_devices.o:  ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/stm32f4xx_it.o: ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/tim.o:          ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/usbd_cdc_if.o:  ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+/tmp/sps_armobjs/usbd_conf.o:    ELF 32-bit LSB relocatable, ARM, EABI5 version 1 (SYSV), not stripped
+Clang ARM objects only; libc declarations shimmed, no linking or target execution.

@@ -1,0 +1,4 @@
+{
+  "tests/test_ui_csv.py::test_t01_missing_logo_safe_start": true,
+  "tests/test_ui_csv.py::test_t14_ui_stale_and_invalid_data": true
+}

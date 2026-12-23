@@ -1,0 +1,8 @@
+Metadata-Version: 2.4
+Name: powerstation
+Version: 1.0.0
+Summary: Smart Power Station desktop master
+Requires-Python: <3.13,>=3.12
+Requires-Dist: PyQt6==6.9.1
+Requires-Dist: pyserial==3.5
+Requires-Dist: matplotlib==3.10.3

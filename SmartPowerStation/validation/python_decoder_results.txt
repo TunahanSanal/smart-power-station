@@ -1,0 +1,1 @@
+PASS: 171 firmware responses; 28 GET snapshots accepted by original Python decoder; all emitted fault/error codes recognized.

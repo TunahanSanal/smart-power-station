@@ -1,5 +1,5 @@
-#ifndef HOST_ADC_H
-#define HOST_ADC_H
+#ifndef MOCK_ADC_H
+#define MOCK_ADC_H
 #include <stdint.h>
 typedef struct {int Instance;} ADC_HandleTypeDef;
 extern ADC_HandleTypeDef hadc1;

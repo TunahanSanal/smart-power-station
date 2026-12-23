@@ -1,0 +1,3 @@
+elapsed=1800.014s ticks=18000 max_gui_gap=0.085s max_worker_gap=0.116s state_errors=0 buffers=[6000, 6000, 6000] events=10
+.
+1 passed in 1800.50s (0:30:00)

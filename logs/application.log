@@ -1,0 +1,2382 @@
+2026-11-28 23:53:25,155 ERROR MainThread Başlangıç başarısız
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\__main__.py", line 35, in main
+    QLocale.setDefault(QLocale(QLocale.Language.Turkish, QLocale.Territory.Turkey))
+                                                         ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'QLocale' has no attribute 'Territory'. Did you mean: 'territory'?
+2026-11-29 00:09:06,798 INFO MainThread Ana pencere gösterildi; başlangıç bağlantısız
+2026-11-29 00:09:30,755 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 00:09:30,755 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 00:09:39,125 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 00:09:39,125 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:26:26,872 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 01:27:26,397 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 01:27:31,752 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 01:27:31,752 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:28:15,728 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:28:15,730 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:28:15,730 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:28:19,660 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:28:19,660 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:28:19,660 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:28:57,897 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:28:57,897 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:29:17,373 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:29:17,373 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:29:26,390 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:29:26,390 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:30:06,327 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:30:06,330 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:30:08,701 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:30:08,701 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 01:30:45,558 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:30:45,558 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:30:45,558 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:31:00,014 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:31:00,014 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:31:00,014 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:31:01,361 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:31:01,361 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:31:01,361 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:31:13,280 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:31:13,280 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:31:25,403 INFO MainThread SIM · SIM · limit = 20
+2026-11-29 01:31:25,494 INFO MainThread SIM · Cihaz durumu · FAULT
+2026-11-29 01:31:25,760 INFO MainThread SIM · SIM · limit = 0
+2026-11-29 01:31:31,890 INFO MainThread SIM · SIM · limit = 10
+2026-11-29 01:31:32,244 INFO MainThread SIM · SIM · limit = 100
+2026-11-29 01:32:04,866 INFO MainThread SIM · SIM · limit = 10
+2026-11-29 01:32:05,043 INFO MainThread SIM · SIM · limit = 1
+2026-11-29 01:32:05,980 INFO MainThread SIM · SIM · limit = 2
+2026-11-29 01:32:06,309 INFO MainThread SIM · SIM · limit = 20
+2026-11-29 01:32:06,520 INFO MainThread SIM · SIM · limit = 200
+2026-11-29 01:32:08,733 INFO MainThread SIM · CLEAR · ACK alındı
+2026-11-29 01:32:08,733 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:32:08,734 INFO MainThread SIM · CLEAR · GET ile doğrulandı
+2026-11-29 01:32:21,580 INFO MainThread SIM · SIM · limit = 20
+2026-11-29 01:32:22,360 INFO MainThread SIM · SIM · limit = 250
+2026-11-29 01:32:33,463 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:32:33,465 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:32:33,465 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:32:34,713 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:32:34,714 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:32:34,714 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:32:50,290 INFO MainThread SIM · SIM · stop = True
+2026-11-29 01:32:50,325 INFO MainThread SIM · Cihaz durumu · ESTOP
+2026-11-29 01:33:17,030 INFO MainThread SIM · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-11-29 01:33:23,196 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:33:23,199 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:33:29,360 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:33:29,360 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:33:30,805 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:33:30,806 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:33:34,942 INFO MainThread SIM · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-11-29 01:33:38,961 INFO MainThread SIM · SIM · stop = False
+2026-11-29 01:33:40,646 INFO MainThread SIM · CLEAR · ACK alındı
+2026-11-29 01:33:40,646 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:33:40,646 INFO MainThread SIM · CLEAR · GET ile doğrulandı
+2026-11-29 01:33:41,830 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:33:41,830 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:33:41,830 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:33:42,903 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:33:42,903 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:33:42,903 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:33:54,201 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:33:54,201 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:33:56,033 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:33:56,033 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 01:34:07,801 INFO MainThread SIM · SIM · stale = True
+2026-11-29 01:34:08,035 INFO MainThread SIM · Cihaz durumu · FAULT
+2026-11-29 01:34:08,258 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-11-29 01:34:08,757 INFO MainThread SIM · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-11-29 01:34:08,757 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:34:08,757 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:34:59,698 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:34:59,698 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:35:01,874 INFO MainThread SIM · SIM · stale = False
+2026-11-29 01:35:04,039 INFO MainThread SIM · CLEAR · ACK alındı
+2026-11-29 01:35:04,040 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:35:04,040 INFO MainThread SIM · CLEAR · GET ile doğrulandı
+2026-11-29 01:35:05,343 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:35:05,347 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:35:05,347 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:35:06,533 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:35:06,534 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:35:06,534 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:35:13,599 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:35:13,600 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:35:14,804 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:35:14,805 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 01:35:22,993 INFO MainThread SIM · SIM · timeout = True
+2026-11-29 01:35:23,306 INFO MainThread SIM · TIMEOUT · GET seq=4761 · deneme 1
+2026-11-29 01:35:23,409 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-11-29 01:35:23,608 INFO MainThread SIM · TIMEOUT · GET seq=4761 · deneme 2
+2026-11-29 01:35:23,609 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:35:23,610 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:35:23,610 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:35:23,610 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:35:47,341 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:35:47,341 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:35:55,641 INFO MainThread SIM · SIM · unplug = True
+2026-11-29 01:35:55,645 ERROR SPS-SIM Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 231, in write
+    self._check()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 228, in _check
+    raise OSError("Simülasyon bağlantısı kesildi")
+OSError: Simülasyon bağlantısı kesildi
+2026-11-29 01:35:55,645 INFO MainThread SIM · TRANSPORT · Simülasyon bağlantısı kesildi · gerçek yük varsa fiziksel stopu kullanın
+2026-11-29 01:36:00,720 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 01:36:00,720 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:36:07,266 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:36:07,266 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:36:07,267 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:36:08,914 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:36:08,914 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:36:08,914 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:36:16,493 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:36:16,493 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:36:31,673 INFO MainThread SIM · SIM · unplug = True
+2026-11-29 01:36:31,698 ERROR SPS-SIM Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 231, in write
+    self._check()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 228, in _check
+    raise OSError("Simülasyon bağlantısı kesildi")
+OSError: Simülasyon bağlantısı kesildi
+2026-11-29 01:36:31,699 INFO MainThread SIM · TRANSPORT · Simülasyon bağlantısı kesildi · gerçek yük varsa fiziksel stopu kullanın
+2026-11-29 01:36:42,403 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 01:36:42,404 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:36:50,417 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:36:50,417 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:36:50,418 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:36:51,876 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:36:51,876 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:36:51,876 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:36:59,232 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:36:59,232 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:37:10,090 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:37:10,090 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 01:37:17,307 INFO MainThread SIM · SIM · malformed = True
+2026-11-29 01:37:17,395 INFO MainThread SIM · PROTOCOL · Satır ASCII değil
+2026-11-29 01:37:17,696 INFO MainThread SIM · TIMEOUT · GET seq=358 · deneme 1
+2026-11-29 01:37:17,696 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:37:17,700 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:37:17,700 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:37:17,700 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:37:41,943 INFO MainThread SIM · SIM · duplicate = True
+2026-11-29 01:37:42,001 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 603 · beklenen 603
+2026-11-29 01:37:56,363 INFO MainThread SIM · SIM · local = True
+2026-11-29 01:38:08,847 INFO MainThread SIM · SIM · local = False
+2026-11-29 01:38:18,782 INFO MainThread SIM · SIM · delay = 0.01
+2026-11-29 01:38:18,992 INFO MainThread SIM · SIM · delay = 0.1
+2026-11-29 01:38:26,441 INFO MainThread SIM · SIM · delay = 1.0
+2026-11-29 01:38:26,759 INFO MainThread SIM · TIMEOUT · GET seq=1047 · deneme 1
+2026-11-29 01:38:26,963 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-11-29 01:38:27,060 INFO MainThread SIM · TIMEOUT · GET seq=1047 · deneme 2
+2026-11-29 01:38:27,062 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:27,363 INFO MainThread SIM · TIMEOUT · GET seq=1048 · deneme 1
+2026-11-29 01:38:27,459 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1047 · beklenen 1048
+2026-11-29 01:38:27,459 INFO MainThread SIM · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-11-29 01:38:27,664 INFO MainThread SIM · TIMEOUT · GET seq=1048 · deneme 2
+2026-11-29 01:38:27,665 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:27,760 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1047 · beklenen 1049
+2026-11-29 01:38:27,965 INFO MainThread SIM · TIMEOUT · STOP seq=1049 · deneme 1
+2026-11-29 01:38:28,064 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1048 · beklenen 1049
+2026-11-29 01:38:28,265 INFO MainThread SIM · TIMEOUT · STOP seq=1049 · deneme 2
+2026-11-29 01:38:28,266 INFO MainThread SIM · TIMEOUT · STOP sonucu belirsiz · fiziksel stopu kullanın
+2026-11-29 01:38:28,364 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1048 · beklenen 1050
+2026-11-29 01:38:28,566 INFO MainThread SIM · TIMEOUT · GET seq=1050 · deneme 1
+2026-11-29 01:38:28,665 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1049 · beklenen 1050
+2026-11-29 01:38:28,867 INFO MainThread SIM · TIMEOUT · GET seq=1050 · deneme 2
+2026-11-29 01:38:28,869 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:28,965 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1049 · beklenen 1051
+2026-11-29 01:38:29,168 INFO MainThread SIM · TIMEOUT · GET seq=1051 · deneme 1
+2026-11-29 01:38:29,266 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1050 · beklenen 1051
+2026-11-29 01:38:29,469 INFO MainThread SIM · TIMEOUT · GET seq=1051 · deneme 2
+2026-11-29 01:38:29,470 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:29,567 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1050 · beklenen 1052
+2026-11-29 01:38:29,770 INFO MainThread SIM · TIMEOUT · GET seq=1052 · deneme 1
+2026-11-29 01:38:29,868 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1051 · beklenen 1052
+2026-11-29 01:38:30,071 INFO MainThread SIM · TIMEOUT · GET seq=1052 · deneme 2
+2026-11-29 01:38:30,072 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:30,169 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1051 · beklenen 1053
+2026-11-29 01:38:30,374 INFO MainThread SIM · TIMEOUT · GET seq=1053 · deneme 1
+2026-11-29 01:38:30,470 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1052 · beklenen 1053
+2026-11-29 01:38:30,675 INFO MainThread SIM · TIMEOUT · GET seq=1053 · deneme 2
+2026-11-29 01:38:30,675 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:30,771 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1052 · beklenen 1054
+2026-11-29 01:38:30,975 INFO MainThread SIM · TIMEOUT · GET seq=1054 · deneme 1
+2026-11-29 01:38:31,074 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1053 · beklenen 1054
+2026-11-29 01:38:31,276 INFO MainThread SIM · TIMEOUT · GET seq=1054 · deneme 2
+2026-11-29 01:38:31,276 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:31,375 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1053 · beklenen 1055
+2026-11-29 01:38:31,577 INFO MainThread SIM · TIMEOUT · GET seq=1055 · deneme 1
+2026-11-29 01:38:31,675 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1054 · beklenen 1055
+2026-11-29 01:38:31,877 INFO MainThread SIM · TIMEOUT · GET seq=1055 · deneme 2
+2026-11-29 01:38:31,879 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:31,976 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1054 · beklenen 1056
+2026-11-29 01:38:32,178 INFO MainThread SIM · TIMEOUT · GET seq=1056 · deneme 1
+2026-11-29 01:38:32,277 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1055 · beklenen 1056
+2026-11-29 01:38:32,479 INFO MainThread SIM · TIMEOUT · GET seq=1056 · deneme 2
+2026-11-29 01:38:32,481 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:32,577 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1055 · beklenen 1057
+2026-11-29 01:38:32,780 INFO MainThread SIM · TIMEOUT · GET seq=1057 · deneme 1
+2026-11-29 01:38:32,878 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1056 · beklenen 1057
+2026-11-29 01:38:33,081 INFO MainThread SIM · TIMEOUT · GET seq=1057 · deneme 2
+2026-11-29 01:38:33,081 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:33,179 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1056 · beklenen 1058
+2026-11-29 01:38:33,381 INFO MainThread SIM · TIMEOUT · GET seq=1058 · deneme 1
+2026-11-29 01:38:33,480 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1057 · beklenen 1058
+2026-11-29 01:38:33,682 INFO MainThread SIM · TIMEOUT · GET seq=1058 · deneme 2
+2026-11-29 01:38:33,682 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:33,781 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1057 · beklenen 1059
+2026-11-29 01:38:33,982 INFO MainThread SIM · TIMEOUT · GET seq=1059 · deneme 1
+2026-11-29 01:38:34,082 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1058 · beklenen 1059
+2026-11-29 01:38:34,282 INFO MainThread SIM · TIMEOUT · GET seq=1059 · deneme 2
+2026-11-29 01:38:34,282 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:34,382 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1058 · beklenen 1060
+2026-11-29 01:38:34,584 INFO MainThread SIM · TIMEOUT · STOP seq=1060 · deneme 1
+2026-11-29 01:38:34,682 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1059 · beklenen 1060
+2026-11-29 01:38:34,884 INFO MainThread SIM · TIMEOUT · STOP seq=1060 · deneme 2
+2026-11-29 01:38:34,884 INFO MainThread SIM · TIMEOUT · STOP sonucu belirsiz · fiziksel stopu kullanın
+2026-11-29 01:38:34,983 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1059 · beklenen 1061
+2026-11-29 01:38:35,185 INFO MainThread SIM · TIMEOUT · GET seq=1061 · deneme 1
+2026-11-29 01:38:35,283 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1060 · beklenen 1061
+2026-11-29 01:38:35,486 INFO MainThread SIM · TIMEOUT · GET seq=1061 · deneme 2
+2026-11-29 01:38:35,486 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:35,584 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1060 · beklenen 1062
+2026-11-29 01:38:35,788 INFO MainThread SIM · TIMEOUT · GET seq=1062 · deneme 1
+2026-11-29 01:38:35,885 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1061 · beklenen 1062
+2026-11-29 01:38:36,088 INFO MainThread SIM · TIMEOUT · GET seq=1062 · deneme 2
+2026-11-29 01:38:36,088 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:36,186 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1061 · beklenen 1063
+2026-11-29 01:38:36,388 INFO MainThread SIM · TIMEOUT · GET seq=1063 · deneme 1
+2026-11-29 01:38:36,487 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1062 · beklenen 1063
+2026-11-29 01:38:36,689 INFO MainThread SIM · TIMEOUT · GET seq=1063 · deneme 2
+2026-11-29 01:38:36,689 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:36,788 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1062 · beklenen 1064
+2026-11-29 01:38:36,990 INFO MainThread SIM · TIMEOUT · GET seq=1064 · deneme 1
+2026-11-29 01:38:36,990 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:37,088 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1063 · beklenen 1065
+2026-11-29 01:38:37,290 INFO MainThread SIM · TIMEOUT · STOP seq=1065 · deneme 1
+2026-11-29 01:38:37,389 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1063 · beklenen 1065
+2026-11-29 01:38:37,591 INFO MainThread SIM · TIMEOUT · STOP seq=1065 · deneme 2
+2026-11-29 01:38:37,591 INFO MainThread SIM · TIMEOUT · STOP sonucu belirsiz · fiziksel stopu kullanın
+2026-11-29 01:38:37,690 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1064 · beklenen 1066
+2026-11-29 01:38:37,891 INFO MainThread SIM · TIMEOUT · GET seq=1066 · deneme 1
+2026-11-29 01:38:37,990 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1065 · beklenen 1066
+2026-11-29 01:38:38,192 INFO MainThread SIM · TIMEOUT · GET seq=1066 · deneme 2
+2026-11-29 01:38:38,192 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:38,291 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1065 · beklenen 1067
+2026-11-29 01:38:38,493 INFO MainThread SIM · TIMEOUT · GET seq=1067 · deneme 1
+2026-11-29 01:38:38,591 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1066 · beklenen 1067
+2026-11-29 01:38:38,793 INFO MainThread SIM · TIMEOUT · GET seq=1067 · deneme 2
+2026-11-29 01:38:38,793 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:38,892 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1066 · beklenen 1068
+2026-11-29 01:38:39,094 INFO MainThread SIM · TIMEOUT · GET seq=1068 · deneme 1
+2026-11-29 01:38:39,192 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1067 · beklenen 1068
+2026-11-29 01:38:39,394 INFO MainThread SIM · TIMEOUT · GET seq=1068 · deneme 2
+2026-11-29 01:38:39,394 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:39,493 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1067 · beklenen 1069
+2026-11-29 01:38:39,695 INFO MainThread SIM · TIMEOUT · GET seq=1069 · deneme 1
+2026-11-29 01:38:39,794 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1068 · beklenen 1069
+2026-11-29 01:38:39,996 INFO MainThread SIM · TIMEOUT · GET seq=1069 · deneme 2
+2026-11-29 01:38:39,996 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:40,094 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1068 · beklenen 1070
+2026-11-29 01:38:40,297 INFO MainThread SIM · TIMEOUT · GET seq=1070 · deneme 1
+2026-11-29 01:38:40,395 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1069 · beklenen 1070
+2026-11-29 01:38:40,598 INFO MainThread SIM · TIMEOUT · GET seq=1070 · deneme 2
+2026-11-29 01:38:40,598 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:40,695 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1069 · beklenen 1071
+2026-11-29 01:38:40,898 INFO MainThread SIM · TIMEOUT · GET seq=1071 · deneme 1
+2026-11-29 01:38:40,997 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1070 · beklenen 1071
+2026-11-29 01:38:41,199 INFO MainThread SIM · TIMEOUT · GET seq=1071 · deneme 2
+2026-11-29 01:38:41,200 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 01:38:41,297 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1070 · beklenen 1072
+2026-11-29 01:38:41,499 INFO MainThread SIM · TIMEOUT · GET seq=1072 · deneme 1
+2026-11-29 01:38:41,598 INFO MainThread SIM · Beklenmeyen veya yinelenen seq 1071 · beklenen 1072
+2026-11-29 01:38:41,741 ERROR SPS-SIM Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 166, in _exchange
+    chunk = self.transport.read(512, min(0.02, remaining))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 247, in read
+    self._check()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 228, in _check
+    raise OSError("Simülasyon bağlantısı kesildi")
+OSError: Simülasyon bağlantısı kesildi
+2026-11-29 01:38:41,741 INFO MainThread SIM · SIM · unplug = True
+2026-11-29 01:38:41,742 INFO MainThread SIM · TRANSPORT · Simülasyon bağlantısı kesildi · gerçek yük varsa fiziksel stopu kullanın
+2026-11-29 01:38:46,152 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 01:38:46,158 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:40:11,082 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:40:11,086 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:47:42,183 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 01:48:04,081 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 01:48:04,081 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:48:08,091 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:48:08,091 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:48:08,091 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:48:10,851 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:48:10,851 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:48:10,851 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:48:21,413 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:48:21,413 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:48:22,916 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:48:22,916 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 01:49:04,265 INFO MainThread SIM · SIM · stale = True
+2026-11-29 01:49:04,534 INFO MainThread SIM · Cihaz durumu · FAULT
+2026-11-29 01:49:04,758 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-11-29 01:49:05,252 INFO MainThread SIM · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-11-29 01:49:05,252 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:49:05,252 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:49:09,629 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:49:09,629 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:49:13,128 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 01:49:13,128 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 01:53:54,963 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 01:57:32,231 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 01:57:39,111 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 01:57:39,111 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 01:57:45,662 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 01:57:45,662 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 01:57:45,662 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 01:57:47,105 INFO MainThread SIM · START · ACK alındı
+2026-11-29 01:57:47,105 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 01:57:47,105 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 01:57:56,059 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 01:57:56,059 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 01:57:57,855 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:57:57,855 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 01:59:01,541 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 01:59:01,541 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 02:01:29,876 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 02:01:29,876 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 02:01:29,876 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 03:13:17,394 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 03:16:16,961 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 03:20:00,393 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 03:20:45,179 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 03:20:45,179 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 03:20:49,220 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 03:20:49,220 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 03:20:49,220 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 03:20:51,269 INFO MainThread SIM · START · ACK alındı
+2026-11-29 03:20:51,269 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 03:20:51,269 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 03:21:01,749 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 03:21:01,749 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 03:21:02,919 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 03:21:02,919 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 03:21:10,089 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 03:21:10,089 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 03:21:23,187 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 03:21:23,187 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 03:21:33,347 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 03:21:33,347 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 03:21:33,347 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 03:22:19,716 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 03:22:31,505 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 03:22:48,367 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 03:22:48,367 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 03:23:13,061 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 03:23:13,061 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 03:24:16,698 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 03:24:23,995 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 03:24:23,995 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 03:24:28,551 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 03:24:28,551 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 03:24:28,551 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 03:24:29,687 INFO MainThread SIM · START · ACK alındı
+2026-11-29 03:24:29,687 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 03:24:29,687 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 03:24:46,337 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 03:24:46,337 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 03:24:48,267 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 03:24:48,267 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 03:25:07,751 INFO MainThread SIM · SIM · stale = True
+2026-11-29 03:25:07,968 INFO MainThread SIM · Cihaz durumu · FAULT
+2026-11-29 03:25:08,176 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-11-29 03:25:08,671 INFO MainThread SIM · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-11-29 03:25:08,671 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 03:25:08,671 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 03:25:13,587 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 03:25:13,587 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 15:34:16,088 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 15:41:19,007 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 16:34:07,538 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 16:41:00,600 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 16:41:08,353 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 16:41:08,353 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 16:41:13,039 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 16:41:13,039 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 16:41:13,039 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 16:41:14,137 INFO MainThread SIM · START · ACK alındı
+2026-11-29 16:41:14,137 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 16:41:14,137 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 16:41:21,774 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 16:41:21,788 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 16:41:31,157 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 16:41:31,157 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 16:41:31,630 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 16:41:31,630 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 16:41:36,575 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 16:41:36,575 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 16:41:45,122 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 16:41:45,122 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 16:42:00,572 INFO MainThread SIM · SIM · stop = True
+2026-11-29 16:42:00,634 INFO MainThread SIM · Cihaz durumu · ESTOP
+2026-11-29 16:42:07,998 INFO MainThread SIM · SIM · stop = False
+2026-11-29 16:42:09,692 INFO MainThread SIM · CLEAR · ACK alındı
+2026-11-29 16:42:09,692 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 16:42:09,692 INFO MainThread SIM · CLEAR · GET ile doğrulandı
+2026-11-29 16:42:11,112 INFO MainThread SIM · ARM · ACK alındı
+2026-11-29 16:42:11,112 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-29 16:42:11,112 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-29 16:42:11,975 INFO MainThread SIM · START · ACK alındı
+2026-11-29 16:42:11,975 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-29 16:42:11,975 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-29 16:42:15,222 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 16:42:15,224 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 16:42:22,436 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-29 16:42:22,436 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-29 16:42:30,702 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-29 16:42:30,702 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-29 16:42:50,954 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 16:42:50,954 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 16:42:50,954 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-29 17:44:03,018 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 17:44:27,096 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 17:44:27,097 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:27,373 INFO MainThread REAL · TIMEOUT · GET seq=2 · deneme 1
+2026-11-29 17:44:27,373 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:27,388 INFO MainThread REAL · STOP · ACK alındı
+2026-11-29 17:44:27,389 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:27,575 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-11-29 17:44:27,701 INFO MainThread REAL · TIMEOUT · GET seq=4 · deneme 1
+2026-11-29 17:44:27,704 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:28,010 INFO MainThread REAL · TIMEOUT · GET seq=4 · deneme 2
+2026-11-29 17:44:28,010 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:28,013 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:28,073 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-11-29 17:44:28,312 INFO MainThread REAL · TIMEOUT · GET seq=5 · deneme 1
+2026-11-29 17:44:28,313 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:28,317 INFO MainThread REAL · STOP · ACK alındı
+2026-11-29 17:44:28,319 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:28,628 INFO MainThread REAL · TIMEOUT · GET seq=7 · deneme 1
+2026-11-29 17:44:28,631 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:28,935 INFO MainThread REAL · TIMEOUT · GET seq=7 · deneme 2
+2026-11-29 17:44:28,937 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:28,940 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:29,238 INFO MainThread REAL · TIMEOUT · GET seq=8 · deneme 1
+2026-11-29 17:44:29,242 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:29,552 INFO MainThread REAL · TIMEOUT · GET seq=8 · deneme 2
+2026-11-29 17:44:29,552 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:29,555 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:29,864 INFO MainThread REAL · TIMEOUT · GET seq=9 · deneme 1
+2026-11-29 17:44:29,867 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:30,177 INFO MainThread REAL · TIMEOUT · GET seq=9 · deneme 2
+2026-11-29 17:44:30,178 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:30,181 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:30,489 INFO MainThread REAL · TIMEOUT · GET seq=10 · deneme 1
+2026-11-29 17:44:30,493 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:30,795 INFO MainThread REAL · TIMEOUT · GET seq=10 · deneme 2
+2026-11-29 17:44:30,796 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:30,799 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:31,112 INFO MainThread REAL · TIMEOUT · GET seq=11 · deneme 1
+2026-11-29 17:44:31,115 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:31,412 INFO MainThread REAL · TIMEOUT · GET seq=11 · deneme 2
+2026-11-29 17:44:31,414 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:31,417 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:31,724 INFO MainThread REAL · TIMEOUT · GET seq=12 · deneme 1
+2026-11-29 17:44:31,727 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:32,027 INFO MainThread REAL · TIMEOUT · GET seq=12 · deneme 2
+2026-11-29 17:44:32,028 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:32,030 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:32,342 INFO MainThread REAL · TIMEOUT · GET seq=13 · deneme 1
+2026-11-29 17:44:32,345 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:32,656 INFO MainThread REAL · TIMEOUT · GET seq=13 · deneme 2
+2026-11-29 17:44:32,656 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:32,659 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:32,969 INFO MainThread REAL · TIMEOUT · GET seq=14 · deneme 1
+2026-11-29 17:44:32,972 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:33,273 INFO MainThread REAL · TIMEOUT · GET seq=14 · deneme 2
+2026-11-29 17:44:33,273 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:33,276 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:33,582 INFO MainThread REAL · TIMEOUT · GET seq=15 · deneme 1
+2026-11-29 17:44:33,585 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:33,888 INFO MainThread REAL · TIMEOUT · GET seq=15 · deneme 2
+2026-11-29 17:44:33,888 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:33,891 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:34,202 INFO MainThread REAL · TIMEOUT · GET seq=16 · deneme 1
+2026-11-29 17:44:34,202 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:34,512 INFO MainThread REAL · TIMEOUT · GET seq=16 · deneme 2
+2026-11-29 17:44:34,512 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:34,515 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:34,827 INFO MainThread REAL · TIMEOUT · GET seq=17 · deneme 1
+2026-11-29 17:44:34,830 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:35,142 INFO MainThread REAL · TIMEOUT · GET seq=17 · deneme 2
+2026-11-29 17:44:35,142 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:35,145 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:35,453 INFO MainThread REAL · TIMEOUT · GET seq=18 · deneme 1
+2026-11-29 17:44:35,456 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:35,769 INFO MainThread REAL · TIMEOUT · GET seq=18 · deneme 2
+2026-11-29 17:44:35,769 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:35,772 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:36,074 INFO MainThread REAL · TIMEOUT · GET seq=19 · deneme 1
+2026-11-29 17:44:36,077 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:36,390 INFO MainThread REAL · TIMEOUT · GET seq=19 · deneme 2
+2026-11-29 17:44:36,390 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:36,393 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:36,707 INFO MainThread REAL · TIMEOUT · GET seq=20 · deneme 1
+2026-11-29 17:44:36,710 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:37,013 INFO MainThread REAL · TIMEOUT · GET seq=20 · deneme 2
+2026-11-29 17:44:37,013 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:37,016 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:37,327 INFO MainThread REAL · TIMEOUT · GET seq=21 · deneme 1
+2026-11-29 17:44:37,330 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:37,638 INFO MainThread REAL · TIMEOUT · GET seq=21 · deneme 2
+2026-11-29 17:44:37,639 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:37,641 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:37,949 INFO MainThread REAL · TIMEOUT · GET seq=22 · deneme 1
+2026-11-29 17:44:37,952 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:38,258 INFO MainThread REAL · TIMEOUT · GET seq=22 · deneme 2
+2026-11-29 17:44:38,259 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:38,262 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:38,570 INFO MainThread REAL · TIMEOUT · GET seq=23 · deneme 1
+2026-11-29 17:44:38,573 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:38,873 INFO MainThread REAL · TIMEOUT · GET seq=23 · deneme 2
+2026-11-29 17:44:38,873 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:38,876 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:39,177 INFO MainThread REAL · TIMEOUT · GET seq=24 · deneme 1
+2026-11-29 17:44:39,179 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:39,489 INFO MainThread REAL · TIMEOUT · GET seq=24 · deneme 2
+2026-11-29 17:44:39,490 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:39,492 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:39,801 INFO MainThread REAL · TIMEOUT · GET seq=25 · deneme 1
+2026-11-29 17:44:39,804 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:40,110 INFO MainThread REAL · TIMEOUT · GET seq=25 · deneme 2
+2026-11-29 17:44:40,110 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:40,112 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:40,412 INFO MainThread REAL · TIMEOUT · GET seq=26 · deneme 1
+2026-11-29 17:44:40,414 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:40,727 INFO MainThread REAL · TIMEOUT · GET seq=26 · deneme 2
+2026-11-29 17:44:40,728 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:40,730 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:41,038 INFO MainThread REAL · TIMEOUT · GET seq=27 · deneme 1
+2026-11-29 17:44:41,041 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:41,361 INFO MainThread REAL · TIMEOUT · GET seq=27 · deneme 2
+2026-11-29 17:44:41,362 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:41,365 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:41,673 INFO MainThread REAL · TIMEOUT · GET seq=28 · deneme 1
+2026-11-29 17:44:41,676 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:41,983 INFO MainThread REAL · TIMEOUT · GET seq=28 · deneme 2
+2026-11-29 17:44:41,983 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:41,987 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:42,291 INFO MainThread REAL · TIMEOUT · GET seq=29 · deneme 1
+2026-11-29 17:44:42,294 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:42,594 INFO MainThread REAL · TIMEOUT · GET seq=29 · deneme 2
+2026-11-29 17:44:42,595 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:42,596 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:42,903 INFO MainThread REAL · TIMEOUT · GET seq=30 · deneme 1
+2026-11-29 17:44:42,903 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:43,207 INFO MainThread REAL · TIMEOUT · GET seq=30 · deneme 2
+2026-11-29 17:44:43,207 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:43,210 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:43,512 INFO MainThread REAL · TIMEOUT · GET seq=31 · deneme 1
+2026-11-29 17:44:43,514 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:43,827 INFO MainThread REAL · TIMEOUT · GET seq=31 · deneme 2
+2026-11-29 17:44:43,828 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:43,831 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:44,143 INFO MainThread REAL · TIMEOUT · GET seq=32 · deneme 1
+2026-11-29 17:44:44,146 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:44,445 INFO MainThread REAL · TIMEOUT · GET seq=32 · deneme 2
+2026-11-29 17:44:44,445 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:44,447 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:44,758 INFO MainThread REAL · TIMEOUT · GET seq=33 · deneme 1
+2026-11-29 17:44:44,760 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:45,062 INFO MainThread REAL · TIMEOUT · GET seq=33 · deneme 2
+2026-11-29 17:44:45,063 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:45,067 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:45,373 INFO MainThread REAL · TIMEOUT · GET seq=34 · deneme 1
+2026-11-29 17:44:45,376 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:45,680 INFO MainThread REAL · TIMEOUT · GET seq=34 · deneme 2
+2026-11-29 17:44:45,680 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:45,683 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:45,984 INFO MainThread REAL · TIMEOUT · GET seq=35 · deneme 1
+2026-11-29 17:44:45,987 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:46,301 INFO MainThread REAL · TIMEOUT · GET seq=35 · deneme 2
+2026-11-29 17:44:46,301 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:46,304 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:46,605 INFO MainThread REAL · TIMEOUT · GET seq=36 · deneme 1
+2026-11-29 17:44:46,608 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:46,920 INFO MainThread REAL · TIMEOUT · GET seq=36 · deneme 2
+2026-11-29 17:44:46,920 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:46,924 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:47,227 INFO MainThread REAL · TIMEOUT · GET seq=37 · deneme 1
+2026-11-29 17:44:47,230 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:47,537 INFO MainThread REAL · TIMEOUT · GET seq=37 · deneme 2
+2026-11-29 17:44:47,538 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:47,542 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:47,856 INFO MainThread REAL · TIMEOUT · GET seq=38 · deneme 1
+2026-11-29 17:44:47,859 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:48,166 INFO MainThread REAL · TIMEOUT · GET seq=38 · deneme 2
+2026-11-29 17:44:48,167 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:48,169 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:48,482 INFO MainThread REAL · TIMEOUT · GET seq=39 · deneme 1
+2026-11-29 17:44:48,486 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:48,793 INFO MainThread REAL · TIMEOUT · GET seq=39 · deneme 2
+2026-11-29 17:44:48,793 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:48,796 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:49,097 INFO MainThread REAL · TIMEOUT · GET seq=40 · deneme 1
+2026-11-29 17:44:49,097 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:49,405 INFO MainThread REAL · TIMEOUT · GET seq=40 · deneme 2
+2026-11-29 17:44:49,405 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:49,410 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:49,712 INFO MainThread REAL · TIMEOUT · GET seq=41 · deneme 1
+2026-11-29 17:44:49,715 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:50,022 INFO MainThread REAL · TIMEOUT · GET seq=41 · deneme 2
+2026-11-29 17:44:50,023 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:50,027 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:50,331 INFO MainThread REAL · TIMEOUT · GET seq=42 · deneme 1
+2026-11-29 17:44:50,335 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:50,637 INFO MainThread REAL · TIMEOUT · GET seq=42 · deneme 2
+2026-11-29 17:44:50,638 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:50,640 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:50,949 INFO MainThread REAL · TIMEOUT · GET seq=43 · deneme 1
+2026-11-29 17:44:50,952 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:51,253 INFO MainThread REAL · TIMEOUT · GET seq=43 · deneme 2
+2026-11-29 17:44:51,254 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:51,260 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:51,558 INFO MainThread REAL · TIMEOUT · GET seq=44 · deneme 1
+2026-11-29 17:44:51,562 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:51,877 INFO MainThread REAL · TIMEOUT · GET seq=44 · deneme 2
+2026-11-29 17:44:51,877 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:51,881 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:52,189 INFO MainThread REAL · TIMEOUT · GET seq=45 · deneme 1
+2026-11-29 17:44:52,193 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:52,496 INFO MainThread REAL · TIMEOUT · GET seq=45 · deneme 2
+2026-11-29 17:44:52,497 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:52,500 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:52,803 INFO MainThread REAL · TIMEOUT · GET seq=46 · deneme 1
+2026-11-29 17:44:52,805 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:53,107 INFO MainThread REAL · TIMEOUT · GET seq=46 · deneme 2
+2026-11-29 17:44:53,108 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:53,111 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:53,421 INFO MainThread REAL · TIMEOUT · GET seq=47 · deneme 1
+2026-11-29 17:44:53,421 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:53,725 INFO MainThread REAL · TIMEOUT · GET seq=47 · deneme 2
+2026-11-29 17:44:53,726 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:53,728 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:54,027 INFO MainThread REAL · TIMEOUT · GET seq=48 · deneme 1
+2026-11-29 17:44:54,032 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:54,337 INFO MainThread REAL · TIMEOUT · GET seq=48 · deneme 2
+2026-11-29 17:44:54,337 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:54,339 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:54,654 INFO MainThread REAL · TIMEOUT · GET seq=49 · deneme 1
+2026-11-29 17:44:54,657 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:54,956 INFO MainThread REAL · TIMEOUT · GET seq=49 · deneme 2
+2026-11-29 17:44:54,957 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:54,961 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:55,265 INFO MainThread REAL · TIMEOUT · GET seq=50 · deneme 1
+2026-11-29 17:44:55,268 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:55,577 INFO MainThread REAL · TIMEOUT · GET seq=50 · deneme 2
+2026-11-29 17:44:55,578 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:55,580 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:55,885 INFO MainThread REAL · TIMEOUT · GET seq=51 · deneme 1
+2026-11-29 17:44:55,888 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:56,198 INFO MainThread REAL · TIMEOUT · GET seq=51 · deneme 2
+2026-11-29 17:44:56,198 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:56,202 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:56,506 INFO MainThread REAL · TIMEOUT · GET seq=52 · deneme 1
+2026-11-29 17:44:56,508 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:56,823 INFO MainThread REAL · TIMEOUT · GET seq=52 · deneme 2
+2026-11-29 17:44:56,824 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:56,827 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:57,130 INFO MainThread REAL · TIMEOUT · GET seq=53 · deneme 1
+2026-11-29 17:44:57,134 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:57,443 INFO MainThread REAL · TIMEOUT · GET seq=53 · deneme 2
+2026-11-29 17:44:57,445 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:57,447 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:57,755 INFO MainThread REAL · TIMEOUT · GET seq=54 · deneme 1
+2026-11-29 17:44:57,758 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:58,068 INFO MainThread REAL · TIMEOUT · GET seq=54 · deneme 2
+2026-11-29 17:44:58,069 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:58,072 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:58,377 INFO MainThread REAL · TIMEOUT · GET seq=55 · deneme 1
+2026-11-29 17:44:58,380 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:58,689 INFO MainThread REAL · TIMEOUT · GET seq=55 · deneme 2
+2026-11-29 17:44:58,690 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:58,694 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:59,003 INFO MainThread REAL · TIMEOUT · GET seq=56 · deneme 1
+2026-11-29 17:44:59,006 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:59,306 INFO MainThread REAL · TIMEOUT · GET seq=56 · deneme 2
+2026-11-29 17:44:59,306 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:59,310 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:59,617 INFO MainThread REAL · TIMEOUT · GET seq=57 · deneme 1
+2026-11-29 17:44:59,620 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:44:59,922 INFO MainThread REAL · TIMEOUT · GET seq=57 · deneme 2
+2026-11-29 17:44:59,922 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:44:59,926 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:00,235 INFO MainThread REAL · TIMEOUT · GET seq=58 · deneme 1
+2026-11-29 17:45:00,238 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:00,541 INFO MainThread REAL · TIMEOUT · GET seq=58 · deneme 2
+2026-11-29 17:45:00,542 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:00,545 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:00,858 INFO MainThread REAL · TIMEOUT · GET seq=59 · deneme 1
+2026-11-29 17:45:00,862 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:01,164 INFO MainThread REAL · TIMEOUT · GET seq=59 · deneme 2
+2026-11-29 17:45:01,165 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:01,167 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:01,468 INFO MainThread REAL · TIMEOUT · GET seq=60 · deneme 1
+2026-11-29 17:45:01,472 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:01,770 INFO MainThread REAL · TIMEOUT · GET seq=60 · deneme 2
+2026-11-29 17:45:01,771 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:01,774 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:02,075 INFO MainThread REAL · TIMEOUT · GET seq=61 · deneme 1
+2026-11-29 17:45:02,078 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:02,390 INFO MainThread REAL · TIMEOUT · GET seq=61 · deneme 2
+2026-11-29 17:45:02,390 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:02,394 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:02,697 INFO MainThread REAL · TIMEOUT · GET seq=62 · deneme 1
+2026-11-29 17:45:02,701 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:03,013 INFO MainThread REAL · TIMEOUT · GET seq=62 · deneme 2
+2026-11-29 17:45:03,013 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:03,016 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:03,320 INFO MainThread REAL · TIMEOUT · GET seq=63 · deneme 1
+2026-11-29 17:45:03,322 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:03,623 INFO MainThread REAL · TIMEOUT · GET seq=63 · deneme 2
+2026-11-29 17:45:03,624 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:03,626 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:03,939 INFO MainThread REAL · TIMEOUT · GET seq=64 · deneme 1
+2026-11-29 17:45:03,942 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:04,250 INFO MainThread REAL · TIMEOUT · GET seq=64 · deneme 2
+2026-11-29 17:45:04,250 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:04,255 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:04,560 INFO MainThread REAL · TIMEOUT · GET seq=65 · deneme 1
+2026-11-29 17:45:04,563 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:04,866 INFO MainThread REAL · TIMEOUT · GET seq=65 · deneme 2
+2026-11-29 17:45:04,866 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:04,868 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:05,173 INFO MainThread REAL · TIMEOUT · GET seq=66 · deneme 1
+2026-11-29 17:45:05,173 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:05,478 INFO MainThread REAL · TIMEOUT · GET seq=66 · deneme 2
+2026-11-29 17:45:05,480 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:05,482 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:05,781 INFO MainThread REAL · TIMEOUT · GET seq=67 · deneme 1
+2026-11-29 17:45:05,785 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:06,102 INFO MainThread REAL · TIMEOUT · GET seq=67 · deneme 2
+2026-11-29 17:45:06,102 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:06,106 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:06,408 INFO MainThread REAL · TIMEOUT · GET seq=68 · deneme 1
+2026-11-29 17:45:06,411 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:06,719 INFO MainThread REAL · TIMEOUT · GET seq=68 · deneme 2
+2026-11-29 17:45:06,719 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:06,722 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:07,029 INFO MainThread REAL · TIMEOUT · GET seq=69 · deneme 1
+2026-11-29 17:45:07,033 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:07,344 INFO MainThread REAL · TIMEOUT · GET seq=69 · deneme 2
+2026-11-29 17:45:07,344 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:07,347 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:07,660 INFO MainThread REAL · TIMEOUT · GET seq=70 · deneme 1
+2026-11-29 17:45:07,662 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:07,968 INFO MainThread REAL · TIMEOUT · GET seq=70 · deneme 2
+2026-11-29 17:45:07,968 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:07,972 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:08,273 INFO MainThread REAL · TIMEOUT · GET seq=71 · deneme 1
+2026-11-29 17:45:08,273 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:08,582 INFO MainThread REAL · TIMEOUT · GET seq=71 · deneme 2
+2026-11-29 17:45:08,582 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:08,585 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:08,883 INFO MainThread REAL · TIMEOUT · GET seq=72 · deneme 1
+2026-11-29 17:45:08,886 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:09,197 INFO MainThread REAL · TIMEOUT · GET seq=72 · deneme 2
+2026-11-29 17:45:09,198 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:09,202 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:09,507 INFO MainThread REAL · TIMEOUT · GET seq=73 · deneme 1
+2026-11-29 17:45:09,510 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:09,821 INFO MainThread REAL · TIMEOUT · GET seq=73 · deneme 2
+2026-11-29 17:45:09,822 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:09,825 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:10,128 INFO MainThread REAL · TIMEOUT · GET seq=74 · deneme 1
+2026-11-29 17:45:10,130 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:10,443 INFO MainThread REAL · TIMEOUT · GET seq=74 · deneme 2
+2026-11-29 17:45:10,444 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:10,448 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:10,748 INFO MainThread REAL · TIMEOUT · GET seq=75 · deneme 1
+2026-11-29 17:45:10,751 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:11,055 INFO MainThread REAL · TIMEOUT · GET seq=75 · deneme 2
+2026-11-29 17:45:11,056 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:11,059 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:11,369 INFO MainThread REAL · TIMEOUT · GET seq=76 · deneme 1
+2026-11-29 17:45:11,374 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:11,681 INFO MainThread REAL · TIMEOUT · GET seq=76 · deneme 2
+2026-11-29 17:45:11,682 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:11,686 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:11,982 INFO MainThread REAL · TIMEOUT · GET seq=77 · deneme 1
+2026-11-29 17:45:11,986 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:12,288 INFO MainThread REAL · TIMEOUT · GET seq=77 · deneme 2
+2026-11-29 17:45:12,288 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:12,293 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:12,598 INFO MainThread REAL · TIMEOUT · GET seq=78 · deneme 1
+2026-11-29 17:45:12,602 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:12,907 INFO MainThread REAL · TIMEOUT · GET seq=78 · deneme 2
+2026-11-29 17:45:12,908 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:12,912 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:13,221 INFO MainThread REAL · TIMEOUT · GET seq=79 · deneme 1
+2026-11-29 17:45:13,224 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:13,538 INFO MainThread REAL · TIMEOUT · GET seq=79 · deneme 2
+2026-11-29 17:45:13,539 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:13,542 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:13,845 INFO MainThread REAL · TIMEOUT · GET seq=80 · deneme 1
+2026-11-29 17:45:13,849 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:14,147 INFO MainThread REAL · TIMEOUT · GET seq=80 · deneme 2
+2026-11-29 17:45:14,148 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:14,150 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:14,459 INFO MainThread REAL · TIMEOUT · GET seq=81 · deneme 1
+2026-11-29 17:45:14,463 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:14,759 INFO MainThread REAL · TIMEOUT · GET seq=81 · deneme 2
+2026-11-29 17:45:14,760 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:14,765 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:15,075 INFO MainThread REAL · TIMEOUT · GET seq=82 · deneme 1
+2026-11-29 17:45:15,079 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:15,391 INFO MainThread REAL · TIMEOUT · GET seq=82 · deneme 2
+2026-11-29 17:45:15,392 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:15,395 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:15,703 INFO MainThread REAL · TIMEOUT · GET seq=83 · deneme 1
+2026-11-29 17:45:15,706 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:16,010 INFO MainThread REAL · TIMEOUT · GET seq=83 · deneme 2
+2026-11-29 17:45:16,012 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:16,015 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:16,325 INFO MainThread REAL · TIMEOUT · GET seq=84 · deneme 1
+2026-11-29 17:45:16,327 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:16,636 INFO MainThread REAL · TIMEOUT · GET seq=84 · deneme 2
+2026-11-29 17:45:16,637 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:16,640 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:16,943 INFO MainThread REAL · TIMEOUT · GET seq=85 · deneme 1
+2026-11-29 17:45:16,946 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:17,257 INFO MainThread REAL · TIMEOUT · GET seq=85 · deneme 2
+2026-11-29 17:45:17,258 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:17,262 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:17,572 INFO MainThread REAL · TIMEOUT · GET seq=86 · deneme 1
+2026-11-29 17:45:17,584 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:17,874 INFO MainThread REAL · TIMEOUT · GET seq=86 · deneme 2
+2026-11-29 17:45:17,874 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:45:17,874 INFO MainThread REAL · STOP · ACK alındı
+2026-11-29 17:45:17,874 INFO MainThread REAL · PROTOCOL · GET alan sayısı 12 olmalı
+2026-11-29 17:45:18,179 INFO MainThread REAL · TIMEOUT · GET seq=88 · deneme 1
+2026-11-29 17:45:18,179 INFO MainThread REAL · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-11-29 17:47:34,752 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 17:48:10,727 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 17:48:10,728 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-11-29 17:48:22,544 INFO MainThread REAL · ARM · ACK alındı
+2026-11-29 17:48:22,547 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-11-29 17:48:22,548 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-11-29 17:48:25,188 INFO MainThread REAL · START · ACK alındı
+2026-11-29 17:48:25,190 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-11-29 17:48:25,190 INFO MainThread REAL · START · GET ile doğrulandı
+2026-11-29 17:48:39,268 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:48:39,271 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:48:57,212 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:48:57,214 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:49:09,436 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:49:09,439 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:49:25,127 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:49:25,130 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:49:33,723 INFO MainThread REAL · SET_REF · ACK alındı
+2026-11-29 17:49:33,726 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-11-29 17:49:44,837 INFO MainThread REAL · SET_REF · ACK alındı
+2026-11-29 17:49:44,839 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-11-29 17:50:02,695 INFO MainThread REAL · STOP · ACK alındı
+2026-11-29 17:50:02,697 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-11-29 17:50:02,697 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-11-29 17:51:09,500 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri.csv
+2026-11-29 17:54:03,769 INFO MainThread REAL · ARM · ACK alındı
+2026-11-29 17:54:03,772 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-11-29 17:54:03,772 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-11-29 17:54:04,714 INFO MainThread REAL · START · ACK alındı
+2026-11-29 17:54:04,718 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-11-29 17:54:04,718 INFO MainThread REAL · START · GET ile doğrulandı
+2026-11-29 17:54:24,353 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:54:24,358 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:54:25,952 INFO MainThread REAL · SET_REF · ACK alındı
+2026-11-29 17:54:25,952 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-11-29 17:54:35,076 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:54:35,082 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:54:40,092 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:54:40,092 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:54:48,172 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-11-29 17:54:48,172 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-11-29 17:55:03,886 INFO MainThread REAL · STOP · ACK alındı
+2026-11-29 17:55:03,890 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-11-29 17:55:03,892 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-11-29 17:55:05,951 INFO MainThread REAL · STOP · ACK alındı
+2026-11-29 17:55:05,951 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-11-29 18:19:46,861 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-29 18:19:56,795 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-29 18:19:56,795 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-29 18:20:03,299 INFO MainThread SIM · STOP · ACK alındı
+2026-11-29 18:20:03,299 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-30 23:51:31,303 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-30 23:51:42,105 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-30 23:51:42,105 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-30 23:51:48,043 INFO MainThread SIM · ARM · ACK alındı
+2026-11-30 23:51:48,043 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-30 23:51:48,043 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-30 23:51:49,177 INFO MainThread SIM · START · ACK alındı
+2026-11-30 23:51:49,177 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-30 23:51:49,177 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-30 23:51:55,172 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-30 23:51:55,172 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-30 23:52:02,039 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-30 23:52:02,039 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-30 23:52:07,315 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-30 23:52:07,315 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-30 23:52:14,051 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-30 23:52:14,055 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-30 23:52:22,354 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-30 23:52:22,354 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-30 23:52:30,901 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-30 23:52:30,901 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-30 23:52:43,524 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri.csv
+2026-11-30 23:52:46,030 INFO MainThread SIM · STOP · ACK alındı
+2026-11-30 23:52:46,030 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-30 23:52:46,030 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-30 23:52:49,099 INFO MainThread SIM · STOP · ACK alındı
+2026-11-30 23:52:49,099 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-30 23:53:36,206 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-11-30 23:53:41,969 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-11-30 23:53:41,969 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-30 23:53:44,365 INFO MainThread SIM · ARM · ACK alındı
+2026-11-30 23:53:44,365 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-11-30 23:53:44,365 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-11-30 23:53:45,769 INFO MainThread SIM · START · ACK alındı
+2026-11-30 23:53:45,769 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-11-30 23:53:45,769 INFO MainThread SIM · START · GET ile doğrulandı
+2026-11-30 23:53:58,939 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-11-30 23:53:58,939 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-11-30 23:54:01,504 INFO MainThread SIM · SET_REF · ACK alındı
+2026-11-30 23:54:01,504 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-11-30 23:54:18,572 INFO MainThread SIM · STOP · ACK alındı
+2026-11-30 23:54:18,572 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-11-30 23:54:18,572 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-11-30 23:54:22,479 INFO MainThread SIM · STOP · ACK alındı
+2026-11-30 23:54:22,479 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 00:37:21,333 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 00:42:23,860 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 00:42:40,420 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 00:42:52,617 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 00:42:54,073 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 00:42:54,073 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 00:42:55,144 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 00:42:55,144 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 00:43:53,456 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 00:59:13,422 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 00:59:14,868 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 00:59:14,868 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 00:59:15,934 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 00:59:15,934 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:00:06,749 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 01:00:22,204 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:00:22,204 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:00:28,023 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:00:28,023 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:00:28,023 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:00:29,030 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:00:29,032 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:00:29,032 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:00:35,877 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:00:35,877 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:00:46,512 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:00:46,513 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:01:02,165 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:01:02,165 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:01:21,638 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri.csv
+2026-12-01 01:01:32,823 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:01:32,823 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:01:46,520 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:01:46,520 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:01:46,520 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:01:53,721 INFO MainThread CSV · Kayıt kapatıldı
+2026-12-01 01:02:08,443 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemmmetri.csv
+2026-12-01 01:02:12,553 INFO MainThread CSV · Kayıt kapatıldı
+2026-12-01 01:02:14,935 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:02:14,935 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:02:17,153 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:02:17,153 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:05:13,936 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 01:05:29,173 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:05:29,173 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:05:35,201 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:05:35,201 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:05:35,201 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:05:36,443 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:05:36,443 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:05:36,443 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:05:40,559 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:05:40,559 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:05:44,453 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:05:44,455 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:05:54,079 INFO MainThread SIM · SIM · stale = True
+2026-12-01 01:05:54,366 INFO MainThread SIM · Cihaz durumu · FAULT
+2026-12-01 01:05:54,590 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-01 01:05:55,089 INFO MainThread SIM · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-01 01:05:55,089 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:05:55,089 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:06:00,037 INFO MainThread SIM · SIM · stale = False
+2026-12-01 01:06:05,396 INFO MainThread SIM · CLEAR · ACK alındı
+2026-12-01 01:06:05,396 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:06:05,396 INFO MainThread SIM · CLEAR · GET ile doğrulandı
+2026-12-01 01:06:06,864 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:06:06,864 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:06:06,864 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:06:07,921 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:06:07,921 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:06:07,921 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:06:09,648 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:06:09,648 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:06:10,797 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:06:10,797 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:07:57,419 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:07:57,419 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:07:57,419 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:26:38,872 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 01:26:40,293 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:26:40,293 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:26:41,362 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:26:41,363 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:27:18,192 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 01:27:36,790 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:27:36,790 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:27:51,529 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:27:51,529 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:27:51,529 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:27:52,481 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:27:52,481 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:27:52,481 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:27:56,775 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:27:56,775 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:28:07,336 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:28:07,336 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:28:29,163 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri.csv
+2026-12-01 01:28:39,740 INFO MainThread SIM · SIM · stop = True
+2026-12-01 01:28:39,836 INFO MainThread SIM · Cihaz durumu · ESTOP
+2026-12-01 01:28:44,625 INFO MainThread SIM · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-01 01:28:47,864 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:28:47,864 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:28:51,821 INFO MainThread SIM · SIM · stop = False
+2026-12-01 01:28:53,429 INFO MainThread SIM · CLEAR · ACK alındı
+2026-12-01 01:28:53,429 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:28:53,429 INFO MainThread SIM · CLEAR · GET ile doğrulandı
+2026-12-01 01:28:54,509 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:28:54,509 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:28:54,509 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:28:55,439 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:28:55,439 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:28:55,439 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:28:56,685 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:28:56,685 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:29:00,654 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:29:00,654 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:29:07,392 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:29:07,392 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:29:11,299 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:29:11,301 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:29:20,945 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:29:20,945 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:29:22,421 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:29:22,421 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:29:37,928 INFO MainThread SIM · SIM · stale = True
+2026-12-01 01:29:38,134 INFO MainThread SIM · Cihaz durumu · FAULT
+2026-12-01 01:29:38,438 INFO MainThread SIM · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-01 01:29:38,939 INFO MainThread SIM · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-01 01:29:38,939 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:29:38,939 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:29:45,300 INFO MainThread SIM · SIM · malformed = True
+2026-12-01 01:29:45,352 INFO MainThread SIM · PROTOCOL · Satır ASCII değil
+2026-12-01 01:29:45,653 INFO MainThread SIM · TIMEOUT · GET seq=1310 · deneme 1
+2026-12-01 01:29:49,764 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:29:49,764 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:29:52,650 INFO MainThread SIM · SIM · unplug = True
+2026-12-01 01:29:52,681 ERROR SPS-SIM Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 231, in write
+    self._check()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\simulator.py", line 228, in _check
+    raise OSError("Simülasyon bağlantısı kesildi")
+OSError: Simülasyon bağlantısı kesildi
+2026-12-01 01:29:52,681 INFO MainThread SIM · TRANSPORT · Simülasyon bağlantısı kesildi · gerçek yük varsa fiziksel stopu kullanın
+2026-12-01 01:30:03,149 INFO MainThread CSV · Kayıt kapatıldı
+2026-12-01 01:30:08,204 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:30:08,204 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:30:14,149 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:30:14,152 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:30:14,152 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:30:15,070 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:30:15,070 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:30:15,070 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:30:18,209 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:30:18,209 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:30:21,379 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:30:21,379 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:30:21,379 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:30:23,419 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:30:23,419 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:31:57,803 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 01:32:00,557 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:32:00,557 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:32:04,720 INFO MainThread SIM · ARM · ACK alındı
+2026-12-01 01:32:04,720 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-01 01:32:04,720 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-01 01:32:05,612 INFO MainThread SIM · START · ACK alındı
+2026-12-01 01:32:05,615 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-01 01:32:05,615 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-01 01:32:16,259 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:32:16,259 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:32:17,510 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:32:17,510 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:32:28,039 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:32:28,039 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:32:34,799 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:32:34,799 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:32:38,889 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-01 01:32:38,889 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-01 01:32:44,251 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-01 01:32:44,253 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-01 01:32:59,449 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:32:59,449 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:32:59,449 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:33:01,709 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:33:01,709 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 01:36:06,029 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 01:36:12,940 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 01:36:12,940 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-01 01:36:47,489 INFO MainThread SIM · STOP · ACK alındı
+2026-12-01 01:36:47,489 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-01 20:37:43,379 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 20:39:05,573 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 20:39:12,603 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 20:39:12,603 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:39:30,572 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:39:30,572 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:39:30,572 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:39:49,422 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:39:49,422 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:39:49,435 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:40:27,607 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-01 20:40:27,612 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-01 20:40:34,285 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 20:40:34,287 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:40:34,287 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 20:40:40,185 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:40:40,192 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:40:40,192 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:40:41,623 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:40:41,623 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:40:41,623 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:41:03,122 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 20:41:03,122 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:41:03,122 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 20:41:17,202 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 20:41:17,202 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:41:19,477 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:41:19,477 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:41:19,477 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:41:20,384 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:41:20,384 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:41:20,384 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:41:33,892 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 20:41:33,892 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:41:33,892 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 20:41:51,883 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:41:51,883 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:41:51,883 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:41:52,681 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:41:52,682 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:41:52,682 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:41:58,839 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-01 20:41:58,842 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-01 20:42:03,342 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 20:42:03,342 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:42:03,342 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 20:42:37,895 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 20:42:37,895 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:42:40,102 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:42:40,106 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:42:40,106 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:42:40,914 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:42:40,914 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:42:40,914 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:42:50,165 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 20:42:50,165 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:42:50,165 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 20:49:58,533 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 20:50:05,214 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 20:50:05,214 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:50:07,794 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:50:07,794 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:50:07,794 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:50:08,794 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:50:08,794 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:50:08,794 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:51:01,217 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-01 20:51:31,513 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-01 20:51:31,514 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:51:31,514 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-01 20:52:00,329 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 20:52:00,331 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 20:52:00,331 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 20:52:01,494 INFO MainThread REAL · START · ACK alındı
+2026-12-01 20:52:01,497 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 20:52:01,497 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 20:54:55,702 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 20:54:55,702 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 20:54:55,702 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 20:59:47,273 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 21:00:31,975 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 21:00:31,976 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 21:00:35,840 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 21:00:35,843 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 21:00:35,843 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 21:00:36,948 INFO MainThread REAL · START · ACK alındı
+2026-12-01 21:00:36,950 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 21:00:36,950 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 21:00:46,768 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-01 21:00:57,191 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-01 21:00:57,193 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 21:00:57,193 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-01 21:01:07,821 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 21:01:07,823 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 21:01:07,823 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 21:01:08,738 INFO MainThread REAL · START · ACK alındı
+2026-12-01 21:01:08,740 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 21:01:08,742 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 21:01:27,351 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 21:01:44,496 INFO MainThread REAL · LOCAL_MODE · Cihaz yerel modda (ARM)
+2026-12-01 21:02:10,648 INFO MainThread REAL · LOCAL_MODE · Cihaz yerel modda (ARM)
+2026-12-01 21:02:40,136 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 21:02:40,139 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 21:02:40,139 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 21:02:51,184 INFO MainThread REAL · START · ACK alındı
+2026-12-01 21:02:51,187 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 21:02:51,187 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 21:03:00,714 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 21:03:00,717 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 21:03:00,717 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 21:04:39,111 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 21:04:39,111 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 21:49:25,037 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-01 21:49:48,988 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-01 21:49:48,990 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 21:55:33,824 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 21:55:33,824 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 21:55:33,824 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 21:55:35,101 INFO MainThread REAL · START · ACK alındı
+2026-12-01 21:55:35,107 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 21:55:35,107 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 21:56:30,835 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:56:30,841 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:57:28,050 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:57:28,051 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:58:21,153 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:58:21,153 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:58:33,984 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:58:33,984 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:59:01,255 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:59:01,261 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:59:10,434 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:59:10,434 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:59:28,774 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 21:59:28,778 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 21:59:57,751 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 21:59:57,751 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 21:59:57,751 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 22:00:08,921 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 22:00:08,921 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 22:00:08,921 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 22:00:10,245 INFO MainThread REAL · START · ACK alındı
+2026-12-01 22:00:10,252 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 22:00:10,252 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 22:00:15,411 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 22:00:15,411 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 22:00:40,825 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-01 22:00:51,209 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-01 22:00:51,211 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 22:00:51,211 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-01 22:00:52,934 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 22:00:52,934 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 22:00:52,934 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 22:00:54,126 INFO MainThread REAL · START · ACK alındı
+2026-12-01 22:00:54,133 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 22:00:54,133 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 22:01:13,444 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 22:01:13,446 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 22:01:30,351 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 22:01:38,771 INFO MainThread REAL · LOCAL_MODE · Cihaz yerel modda (ARM)
+2026-12-01 22:01:42,060 INFO MainThread REAL · LOCAL_MODE · Cihaz yerel modda (ARM)
+2026-12-01 22:01:53,153 INFO MainThread REAL · ARM · ACK alındı
+2026-12-01 22:01:53,171 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-01 22:01:53,171 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-01 22:01:56,251 INFO MainThread REAL · START · ACK alındı
+2026-12-01 22:01:56,251 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-01 22:01:56,251 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-01 22:02:06,781 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 22:02:06,781 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 22:02:21,021 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 22:02:21,021 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 22:02:59,306 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-01 22:02:59,306 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-01 22:03:30,301 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 22:03:30,301 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-01 22:03:30,301 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-01 22:06:57,661 INFO MainThread REAL · STOP · ACK alındı
+2026-12-01 22:06:57,671 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-05 18:00:48,498 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-05 18:00:54,844 INFO MainThread SIM · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-05 18:00:54,844 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-05 18:00:58,074 INFO MainThread SIM · ARM · ACK alındı
+2026-12-05 18:00:58,074 INFO MainThread SIM · Cihaz durumu · ARMED
+2026-12-05 18:00:58,074 INFO MainThread SIM · ARM · GET ile doğrulandı
+2026-12-05 18:00:59,096 INFO MainThread SIM · START · ACK alındı
+2026-12-05 18:00:59,097 INFO MainThread SIM · Cihaz durumu · RUNNING
+2026-12-05 18:00:59,097 INFO MainThread SIM · START · GET ile doğrulandı
+2026-12-05 18:01:05,553 INFO MainThread SIM · SET_LOAD · ACK alındı
+2026-12-05 18:01:05,553 INFO MainThread SIM · SET_LOAD · GET ile doğrulandı
+2026-12-05 18:01:06,815 INFO MainThread SIM · SET_REF · ACK alındı
+2026-12-05 18:01:06,815 INFO MainThread SIM · SET_REF · GET ile doğrulandı
+2026-12-05 18:01:50,266 INFO MainThread SIM · SIM · malformed = True
+2026-12-05 18:01:50,329 INFO MainThread SIM · PROTOCOL · Satır ASCII değil
+2026-12-05 18:01:50,630 INFO MainThread SIM · TIMEOUT · GET seq=563 · deneme 1
+2026-12-05 18:01:50,630 INFO MainThread SIM · TIMEOUT · GET doğrulanamadı · fiziksel stopu kullanın
+2026-12-05 18:01:50,630 INFO MainThread SIM · STOP · ACK alındı
+2026-12-05 18:01:50,630 INFO MainThread SIM · Cihaz durumu · DISARMED
+2026-12-05 18:01:50,630 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-05 18:02:00,822 INFO MainThread SIM · SIM · stop = True
+2026-12-05 18:02:00,837 INFO MainThread SIM · Cihaz durumu · ESTOP
+2026-12-05 18:02:04,529 INFO MainThread SIM · STOP · ACK alındı
+2026-12-05 18:02:04,530 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-05 18:02:07,859 INFO MainThread SIM · SIM · stop = False
+2026-12-05 18:02:13,054 INFO MainThread SIM · STOP · ACK alındı
+2026-12-05 18:02:13,054 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-05 18:02:16,883 INFO MainThread SIM · STOP · ACK alındı
+2026-12-05 18:02:16,883 INFO MainThread SIM · STOP · GET ile doğrulandı
+2026-12-16 21:52:20,498 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-16 21:53:39,561 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-16 21:53:39,561 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-16 21:54:14,964 INFO MainThread REAL · ARM · ACK alındı
+2026-12-16 21:54:14,964 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-16 21:54:14,964 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-16 21:54:16,277 INFO MainThread REAL · START · ACK alındı
+2026-12-16 21:54:16,279 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-16 21:54:16,288 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-16 21:54:33,785 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-16 21:54:49,260 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 21:54:49,265 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 21:54:52,298 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-16 21:54:52,301 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-16 21:54:52,301 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-16 21:54:54,671 INFO MainThread REAL · ARM · ACK alındı
+2026-12-16 21:54:54,680 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-16 21:54:54,680 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-16 21:54:56,042 INFO MainThread REAL · START · ACK alındı
+2026-12-16 21:54:56,042 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-16 21:54:56,042 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-16 21:55:08,105 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 21:55:08,105 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-16 21:55:08,105 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 21:55:17,761 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 21:55:17,765 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 21:55:19,908 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 21:55:19,908 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 22:06:21,086 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-16 22:06:48,659 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-16 22:06:48,662 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-16 22:06:49,135 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-16 22:06:49,644 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-16 22:06:49,644 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 22:06:49,644 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 22:08:43,782 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-16 22:24:06,862 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 22:24:06,862 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 22:24:08,404 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 22:24:08,404 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-16 22:24:10,545 INFO MainThread REAL · STOP · ACK alındı
+2026-12-16 22:24:10,545 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:18:27,250 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-18 13:22:08,986 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-18 13:22:08,987 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:22:33,023 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:22:33,025 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:22:33,025 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:22:34,918 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:22:34,920 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:22:34,922 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:24:17,142 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:24:17,145 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:24:17,255 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:24:49,601 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:24:49,603 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:24:51,092 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:24:51,094 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:24:51,095 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:24:54,929 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:24:54,931 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:24:54,931 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:24:56,049 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:24:56,051 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:24:56,051 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:25:02,052 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:25:02,054 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:25:02,265 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:25:04,353 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:25:04,355 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:25:04,355 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:26:36,967 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:27:54,682 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:27:54,684 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:27:54,684 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:27:55,815 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:27:55,817 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:27:55,817 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:27:56,628 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:27:56,630 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:27:56,631 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:28:13,944 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-18 13:28:23,926 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:28:23,928 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:28:25,298 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:28:25,300 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:28:25,300 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:28:29,614 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:28:29,616 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:28:29,616 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:28:30,586 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:28:30,587 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:28:30,588 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:29:11,444 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:29:11,445 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:29:51,276 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:29:51,278 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:29:51,382 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:30:42,774 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:30:42,777 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:30:42,777 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:30:44,158 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:30:44,160 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:30:44,160 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:30:46,251 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:30:46,253 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:30:46,253 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:30:50,071 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:30:50,073 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:30:53,599 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:31:18,591 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:31:18,593 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:31:20,167 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:31:20,169 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:31:20,170 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:31:27,524 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri.csv
+2026-12-18 13:31:52,547 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:31:52,549 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:31:52,549 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:31:55,773 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:31:55,775 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:31:55,775 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:32:16,853 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:32:16,855 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:34:40,596 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:34:40,597 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:34:40,810 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:35:06,163 INFO MainThread CSV · Kayıt kapatıldı
+2026-12-18 13:37:44,072 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:37:44,077 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:37:44,077 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:37:45,439 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:37:45,439 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:37:45,439 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:37:48,629 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:37:48,629 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:37:48,629 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:38:51,586 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:38:51,586 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:39:06,635 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:39:06,635 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:39:36,310 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:39:36,310 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:40:40,924 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:40:52,812 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:40:52,812 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:40:54,136 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:40:54,136 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:40:54,136 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:40:55,796 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:40:55,812 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:40:55,812 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:40:56,640 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:40:56,640 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:40:56,640 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:40:58,347 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:40:58,347 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:41:00,344 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:41:00,344 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:41:46,043 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:41:46,043 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:41:46,251 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:41:56,878 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:41:56,878 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:41:56,878 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:41:58,691 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:41:58,691 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:41:58,691 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:42:00,825 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:42:00,825 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:42:00,825 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:42:03,242 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:42:03,244 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:42:15,907 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:42:15,907 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:42:26,020 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:42:26,020 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:42:26,335 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:42:33,744 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:42:33,750 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:42:33,750 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:42:34,685 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:42:34,685 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:42:36,224 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:42:36,224 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:42:36,224 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:42:37,260 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:42:37,260 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:42:37,260 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:42:43,241 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:42:43,247 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:42:54,257 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:42:54,257 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:43:07,915 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:43:07,915 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:43:08,118 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:43:25,626 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:43:25,626 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:43:25,626 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:43:27,202 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:43:27,205 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:43:27,205 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:43:28,122 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:43:28,122 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:43:28,122 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:43:52,017 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:43:52,017 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:43:57,159 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:43:57,159 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:44:16,666 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:44:16,668 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:44:54,316 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:44:54,316 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:47:10,024 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:47:25,911 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:47:25,911 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:47:27,322 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:47:27,328 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:47:27,328 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:50:00,032 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:50:07,316 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:50:07,322 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:50:07,322 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:50:08,173 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:50:08,173 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:50:09,472 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:50:09,475 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:50:09,475 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:50:10,768 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:50:10,768 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:50:10,768 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:50:12,643 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:50:12,645 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:50:19,788 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:50:19,789 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:50:19,991 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 13:50:28,298 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 13:50:28,298 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:50:28,298 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 13:50:30,504 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:50:30,505 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:50:30,505 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:50:31,299 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:50:31,301 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:50:31,301 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:50:32,435 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:50:32,437 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:50:33,629 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:50:33,631 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 13:50:44,362 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:50:44,362 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:50:44,362 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:50:47,858 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:50:47,858 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:50:50,030 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 13:50:50,030 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 13:52:53,300 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-18 13:53:10,004 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-18 13:53:10,004 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 13:53:23,156 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri.csv
+2026-12-18 13:53:49,039 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 13:53:49,039 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 13:53:49,039 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 13:53:49,976 INFO MainThread REAL · START · ACK alındı
+2026-12-18 13:53:49,976 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 13:53:49,976 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 13:56:54,659 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:56:54,659 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:57:06,858 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:57:06,858 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:57:16,920 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:57:16,926 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:57:38,501 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:57:38,501 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:58:12,571 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:58:12,571 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:58:39,431 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 13:58:39,433 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 13:59:58,545 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 13:59:58,545 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:00:05,665 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:00:05,665 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:00:14,922 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:00:14,922 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:00:16,337 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 14:00:41,071 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 14:00:41,071 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:00:41,071 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 14:00:42,120 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 14:00:42,120 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 14:00:42,120 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 14:00:43,146 INFO MainThread REAL · START · ACK alındı
+2026-12-18 14:00:43,146 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 14:00:43,146 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 14:00:45,117 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 14:00:45,118 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 14:01:12,609 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:01:12,609 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:01:30,101 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:01:30,101 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:01:48,508 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:01:48,508 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:02:06,132 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:02:06,132 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:05:16,636 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:05:16,636 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:05:46,252 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 14:07:01,041 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 14:07:01,041 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:07:01,041 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 14:07:03,292 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 14:07:03,292 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 14:07:03,292 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 14:07:04,165 INFO MainThread REAL · START · ACK alındı
+2026-12-18 14:07:04,165 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 14:07:04,165 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 14:07:55,287 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 14:07:55,287 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 14:08:03,597 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-18 14:09:16,121 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 14:09:16,121 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:09:16,124 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 14:09:17,031 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:09:17,031 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:09:18,424 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 14:09:18,424 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 14:09:18,424 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 14:09:20,504 INFO MainThread REAL · START · ACK alındı
+2026-12-18 14:09:20,504 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 14:09:20,504 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 14:09:23,270 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 14:09:23,270 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 14:09:27,020 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:09:27,020 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:10:11,917 INFO MainThread CSV · Kayıt kapatıldı
+2026-12-18 14:10:24,834 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-18 14:10:42,840 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 14:10:42,842 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:10:42,842 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 14:10:43,723 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:10:43,723 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:10:45,694 INFO MainThread REAL · ARM · ACK alındı
+2026-12-18 14:10:45,694 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-18 14:10:45,694 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-18 14:10:46,472 INFO MainThread REAL · START · ACK alındı
+2026-12-18 14:10:46,472 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-18 14:10:46,472 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-18 14:10:47,980 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-18 14:10:47,980 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-18 14:10:49,648 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:10:49,648 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:11:03,225 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:11:03,225 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:11:13,301 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-18 14:11:13,301 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-18 14:11:38,989 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:11:38,991 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:11:38,991 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:11:45,569 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:11:45,569 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:11:53,921 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:11:53,921 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:12:12,729 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-18 14:12:12,729 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-18 14:12:15,188 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:12:15,188 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:12:16,205 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-18 14:12:16,205 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:12:16,205 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-18 14:12:25,563 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:12:25,563 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-18 14:12:28,900 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-18 14:12:28,900 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-18 14:12:41,517 INFO MainThread REAL · STOP · ACK alındı
+2026-12-18 14:12:41,517 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:22:14,791 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 09:22:32,126 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:22:32,126 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:22:40,733 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:22:41,641 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:22:41,650 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:22:44,590 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:22:56,732 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 09:22:57,231 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 09:22:57,231 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:22:57,231 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:23:53,211 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:23:53,211 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:00,817 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:00,837 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:11,855 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:11,861 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:24,363 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:24,363 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:26,494 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:24:26,494 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:24:26,973 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 09:24:27,475 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 09:24:27,475 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:27,475 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:50,530 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:50,533 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:58,397 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:58,397 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:24:59,283 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:24:59,296 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:03,238 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:03,238 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:05,638 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:25:05,638 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:25:06,125 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 09:25:06,622 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 09:25:06,622 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:06,622 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:23,767 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:23,773 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:24,444 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:24,444 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:24,571 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:24,576 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:24,778 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:24,778 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:24,999 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:24,999 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:25:25,159 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:25:25,166 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:43,894 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:43,897 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:44,174 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:44,177 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:44,321 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:44,323 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:44,456 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:44,459 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:44,588 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:44,591 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:46,102 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:46,103 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:26:47,924 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:26:47,925 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:26:48,403 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 09:26:48,901 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 09:26:48,904 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:26:48,906 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:27:20,998 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:27:20,999 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:39,551 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:29:39,551 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:29:40,023 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 09:29:40,522 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 09:29:40,525 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:40,528 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:41,094 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:41,096 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:41,833 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:41,836 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:42,135 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:42,138 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:43,472 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:43,475 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:43,620 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:43,623 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:43,766 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:43,770 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:29:43,912 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:29:43,915 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:01,290 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:01,293 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:02,327 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:03,629 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:09,277 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:10,092 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:10,095 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:17,728 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:17,732 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:18,710 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:25,024 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:26,062 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:26,065 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:28,053 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:28,054 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:29,271 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:31:29,271 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:31:31,469 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:51,769 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:51,772 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:53,045 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:53,562 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:53,801 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:53,921 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:54,060 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:54,973 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:31:54,976 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:31:56,556 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:31:56,681 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:10,662 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:11,165 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:12,022 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:32:12,026 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:32:12,971 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:32:12,973 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:32:23,739 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:23,958 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:24,128 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:24,257 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:24,404 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:32:25,412 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:32:25,415 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:32:26,903 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:32:26,906 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:07,839 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:08,810 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:08,812 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:09,144 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:09,146 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:10,112 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:15,358 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:16,708 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:16,711 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:17,618 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:17,622 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:17,758 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:17,760 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:17,905 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:17,908 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:18,054 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:18,057 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:35,551 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:35,555 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:35,879 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:35,882 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:36,011 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:36,015 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:36,152 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:36,156 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:36,369 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:36,369 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:36,642 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:36,645 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:36,782 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:36,786 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:38,806 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:38,945 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:39,093 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:39,224 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:39,366 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:33:40,617 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:40,620 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:59,591 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:59,595 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:59,816 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:59,820 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:33:59,941 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:33:59,945 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:00,096 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:00,098 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:21,842 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:21,845 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:22,867 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:34:24,360 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:24,363 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:34,893 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:34,896 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:35,864 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:34:48,307 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:48,309 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:49,433 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:34:56,023 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:56,026 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:56,249 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:56,252 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:34:57,829 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:34:59,137 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:34:59,140 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:36:05,059 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:36:05,062 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:36:06,228 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:36:06,388 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:36:06,606 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:36:07,537 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:36:07,540 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:36:07,727 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:36:07,727 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:36:24,229 ERROR SPS-REAL Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\serial_transport.py", line 36, in write
+    if self.serial.write(data) != len(data):
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\serial\serialwin32.py", line 317, in write
+    raise SerialException("WriteFile failed ({!r})".format(ctypes.WinError()))
+serial.serialutil.SerialException: WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22))
+2026-12-23 09:36:24,254 INFO MainThread REAL · TRANSPORT · WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22)) · gerçek yük varsa fiziksel stopu kullanın
+2026-12-23 09:48:10,147 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 09:48:26,645 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:48:26,645 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 09:48:29,481 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:48:29,481 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:48:30,709 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:48:31,348 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:48:31,573 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 09:48:53,553 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 09:48:53,555 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 09:50:15,769 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 09:50:22,855 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 09:50:22,855 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 10:00:56,936 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:00:56,937 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:16,662 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 10:05:38,423 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 10:05:38,423 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 10:05:40,671 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:05:40,674 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:42,032 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:05:43,245 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:05:43,248 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:47,698 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:05:47,702 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:48,028 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:05:48,032 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:48,156 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:05:48,158 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:48,281 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:05:48,284 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:05:49,404 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:06:08,863 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:06:09,768 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:09,770 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:10,330 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:10,334 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:10,485 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:10,488 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:10,619 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:10,621 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:10,766 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:10,768 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:10,921 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:10,924 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:11,053 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:11,056 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:11,208 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:11,211 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:11,432 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:11,435 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:06:50,695 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:06:50,695 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:07:37,823 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 10:08:30,983 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 10:08:30,983 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 10:09:08,948 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:23:49,537 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:23:51,055 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:23:51,058 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:23:53,731 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:23:53,734 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:23:54,438 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:23:54,441 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:23:54,956 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:23:54,959 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:23:55,111 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:23:55,114 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:23:55,325 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:23:55,327 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:36:10,532 ERROR SPS-REAL Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\serial_transport.py", line 36, in write
+    if self.serial.write(data) != len(data):
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\serial\serialwin32.py", line 317, in write
+    raise SerialException("WriteFile failed ({!r})".format(ctypes.WinError()))
+serial.serialutil.SerialException: WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22))
+2026-12-23 10:36:10,568 INFO MainThread REAL · TRANSPORT · WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22)) · gerçek yük varsa fiziksel stopu kullanın
+2026-12-23 10:46:53,563 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 10:47:20,849 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 10:47:20,888 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 10:47:22,466 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:47:23,423 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:23,434 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:23,949 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:23,949 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:24,140 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:24,148 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:24,316 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:24,332 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:24,496 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:24,499 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:24,668 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:24,683 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:40,320 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:47:41,309 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:41,316 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:41,755 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:41,755 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:41,964 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:41,979 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:42,107 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:42,107 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:53,620 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:47:53,924 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:47:54,818 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:54,818 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:55,314 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:55,314 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:55,490 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:55,490 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:55,649 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:55,649 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:55,825 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:55,837 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:47:56,053 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:47:56,053 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:04,299 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:04,301 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:05,549 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:05,817 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:06,147 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:06,265 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:06,713 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:26,622 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:26,622 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:27,246 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:27,246 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:27,452 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:27,455 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:27,660 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:27,660 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:28,888 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:30,039 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:30,039 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:30,214 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:30,221 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:30,405 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:30,405 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:30,597 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:30,614 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:30,789 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:30,789 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:31,012 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:31,012 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:48:40,500 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:48:41,296 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:48:41,296 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:19,095 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:37,197 INFO MainThread CSV · C:/Users/TUNAHAN/Desktop/telemetri_test.csv
+2026-12-23 10:49:39,591 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:39,752 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:39,903 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:40,053 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:40,212 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:40,400 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:40,531 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:41,602 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:41,602 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:41,777 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:41,793 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:41,936 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:41,936 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:42,095 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:42,095 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:42,249 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:42,255 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:42,398 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:42,398 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:43,743 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:43,743 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:43,918 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:43,918 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:44,753 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:44,922 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:45,065 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:45,280 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:55,935 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:56,254 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:56,441 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:56,672 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:49:57,417 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:57,435 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:57,642 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:57,642 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:49:57,850 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:49:57,857 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:50:05,953 INFO MainThread CSV · Kayıt kapatıldı
+2026-12-23 10:50:07,691 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:50:07,691 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:16,370 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:16,370 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:20,788 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 10:52:20,788 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 10:52:26,079 ERROR SPS-REAL Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 364, in run
+    self._poll()
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 216, in _poll
+    result = self._exchange("GET")
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\serial_transport.py", line 36, in write
+    if self.serial.write(data) != len(data):
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\serial\serialwin32.py", line 317, in write
+    raise SerialException("WriteFile failed ({!r})".format(ctypes.WinError()))
+serial.serialutil.SerialException: WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22))
+2026-12-23 10:52:26,085 INFO MainThread REAL · TRANSPORT · WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22)) · gerçek yük varsa fiziksel stopu kullanın
+2026-12-23 10:52:43,611 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 10:52:43,611 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 10:52:45,502 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:45,502 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:46,795 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:52:48,092 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:48,092 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:48,410 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:48,410 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:48,619 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:48,619 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:48,826 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:48,826 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:48,970 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:48,970 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:49,352 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:49,360 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:52:49,562 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:52:49,562 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:53:34,534 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:35,045 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:35,192 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:35,354 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:35,508 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:35,663 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:36,110 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:36,434 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:36,658 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:38,199 INFO MainThread REAL · ESTOP_ACTIVE · Fiziksel stop etkin veya kilitli (CLEAR)
+2026-12-23 10:53:39,686 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:53:39,689 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:54:19,387 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:54:19,390 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:54:20,667 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 10:54:20,670 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 10:54:20,670 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 10:54:34,878 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 10:54:34,881 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 10:54:34,882 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 10:54:35,735 INFO MainThread REAL · START · ACK alındı
+2026-12-23 10:54:35,739 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 10:54:35,739 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 10:54:52,189 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 10:54:52,192 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 10:54:55,935 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:54:55,938 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:55:38,146 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-23 10:55:55,615 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 10:55:55,618 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 10:55:55,618 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 10:56:06,993 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 10:56:06,996 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 10:56:06,996 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 10:56:09,573 INFO MainThread REAL · START · ACK alındı
+2026-12-23 10:56:09,575 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 10:56:09,575 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 10:56:14,165 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 10:56:14,168 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 10:56:18,280 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:56:18,283 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:56:28,482 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:56:28,485 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:56:32,480 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:56:32,483 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:56:42,415 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:56:42,417 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:56:46,066 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 10:56:46,068 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 10:56:53,865 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:56:53,867 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:56:56,880 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-23 10:57:00,195 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:57:00,197 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:57:01,350 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 10:57:01,353 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 10:57:01,353 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 10:57:02,771 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 10:57:02,773 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 10:57:02,773 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 10:57:43,131 INFO MainThread REAL · START · ACK alındı
+2026-12-23 10:57:43,134 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 10:57:43,134 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 10:57:45,853 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 10:57:45,855 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 10:57:47,088 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:57:47,090 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:57:47,194 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-23 10:57:54,457 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 10:57:54,460 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 10:57:54,460 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 10:57:55,876 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 10:57:55,879 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 10:57:55,879 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 10:57:56,764 INFO MainThread REAL · START · ACK alındı
+2026-12-23 10:57:56,767 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 10:57:56,767 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 10:57:58,172 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 10:57:58,174 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 10:58:02,775 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:58:02,778 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 10:58:02,778 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 10:58:04,982 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 10:58:04,982 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 11:41:07,890 INFO MainThread Ana pencere bağlantısız durumda gösterildi
+2026-12-23 11:42:02,038 INFO MainThread REAL · HELLO · SPS v1 tanındı, GET bekleniyor
+2026-12-23 11:42:02,038 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 11:42:03,923 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 11:42:03,932 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 11:42:04,850 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 11:42:04,859 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 11:42:04,859 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 11:42:10,237 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 11:42:10,237 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 11:42:10,237 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 11:42:11,068 INFO MainThread REAL · START · ACK alındı
+2026-12-23 11:42:11,075 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 11:42:11,075 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 11:42:15,810 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 11:42:15,810 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 11:42:19,334 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 11:42:19,334 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 11:43:14,042 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-23 11:45:50,556 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 11:45:50,556 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 11:45:50,556 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 11:45:53,458 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 11:45:53,458 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 11:45:53,458 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 11:45:54,402 INFO MainThread REAL · START · ACK alındı
+2026-12-23 11:45:54,402 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 11:45:54,402 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 11:46:00,943 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 11:46:00,943 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 11:46:02,391 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 11:46:02,391 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 11:46:38,227 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 11:46:38,227 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 11:47:29,343 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-23 11:47:34,618 INFO MainThread REAL · CLEAR · ACK alındı
+2026-12-23 11:47:34,618 INFO MainThread REAL · Cihaz durumu · DISARMED
+2026-12-23 11:47:34,618 INFO MainThread REAL · CLEAR · GET ile doğrulandı
+2026-12-23 11:47:38,754 INFO MainThread REAL · ARM · ACK alındı
+2026-12-23 11:47:38,754 INFO MainThread REAL · Cihaz durumu · ARMED
+2026-12-23 11:47:38,754 INFO MainThread REAL · ARM · GET ile doğrulandı
+2026-12-23 11:47:44,139 INFO MainThread REAL · START · ACK alındı
+2026-12-23 11:47:44,139 INFO MainThread REAL · Cihaz durumu · RUNNING
+2026-12-23 11:47:44,139 INFO MainThread REAL · START · GET ile doğrulandı
+2026-12-23 11:47:46,038 INFO MainThread REAL · SET_LOAD · ACK alındı
+2026-12-23 11:47:46,040 INFO MainThread REAL · SET_LOAD · GET ile doğrulandı
+2026-12-23 11:47:47,349 INFO MainThread REAL · SET_REF · ACK alındı
+2026-12-23 11:47:47,352 INFO MainThread REAL · SET_REF · GET ile doğrulandı
+2026-12-23 11:56:50,755 INFO MainThread REAL · Cihaz durumu · FAULT
+2026-12-23 11:58:09,771 INFO MainThread REAL · Cihaz durumu · ESTOP
+2026-12-23 12:07:45,709 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 12:07:45,711 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 12:07:45,755 INFO MainThread REAL · STOP · ACK alındı
+2026-12-23 12:07:45,757 INFO MainThread REAL · STOP · GET ile doğrulandı
+2026-12-23 12:07:49,964 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 12:09:59,963 ERROR SPS-REAL Haberleşme işçisi durdu
+Traceback (most recent call last):
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 355, in run
+    self._command(*work)
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 304, in _command
+    result = self._exchange(command, arg)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\controller.py", line 160, in _exchange
+    self.transport.write(request.encode())
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\src\powerstation\serial_transport.py", line 36, in write
+    if self.serial.write(data) != len(data):
+       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\TUNAHAN\Desktop\Embedded_Systems\.venv\Lib\site-packages\serial\serialwin32.py", line 317, in write
+    raise SerialException("WriteFile failed ({!r})".format(ctypes.WinError()))
+serial.serialutil.SerialException: WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22))
+2026-12-23 12:09:59,992 INFO MainThread REAL · STALE · Geçerli ölçüm en az 500 ms önce alındı veya henüz alınmadı
+2026-12-23 12:10:00,000 INFO MainThread REAL · STALE · 1 s · ölçüme bağlı komut kilidi ve STOP isteği
+2026-12-23 12:10:00,004 INFO MainThread REAL · TRANSPORT · WriteFile failed (PermissionError(13, 'Aygıt komutu algılayamıyor.', None, 22)) · gerçek yük varsa fiziksel stopu kullanın

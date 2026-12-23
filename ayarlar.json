@@ -1,0 +1,9 @@
+{
+  "theme": "dark",
+  "width": 1536,
+  "height": 793,
+  "graph_seconds": 60,
+  "logo_path": "",
+  "show_power": true,
+  "show_energy": false
+}

@@ -1,0 +1,35 @@
+Changed:
+BASLA.md
+Core/Inc/app.h
+Core/Src/app.c
+Core/Src/main.c
+Core/Src/stm32f4xx_it.c
+USB_DEVICE/Target/usbd_conf.c
+validation/host/main.h
+validation/host/test.c
+Added:
+CHANGELOG.md
+Core/Inc/sps_devices.h
+Core/Src/sps_devices.c
+HARDWARE_CONNECTIONS.md
+HARDWARE_TEST_PLAN.md
+README.md
+VALIDATION_REPORT.md
+validation/arm_header_shims/stdio.h
+validation/arm_header_shims/stdlib.h
+validation/arm_header_shims/string.h
+validation/arm_object_results.txt
+validation/check_python.py
+validation/hal_syntax_results.txt
+validation/host/adc.h
+validation/host/i2c.h
+validation/python_decoder_results.txt
+validation/python_original_tests.txt
+validation/rc1_host_results.txt
+validation/rc1_missing_sensor_results.txt
+validation/run_host_tests.sh
+validation/source_diff.txt
+validation/stage45_host_results.txt
+Removed (excluding Debug):
+validation/host_results.txt
+IOC identical: True
